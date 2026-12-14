@@ -1,0 +1,1070 @@
+[
+  {
+    "n": 1,
+    "t": 0.0,
+    "beat": "hook",
+    "size": "ECU",
+    "angle": "eye",
+    "intent": "빈 의자 앞 손의 망설임으로 아무도 맡지 않던 자리의 무게를 보여준다",
+    "axis": {
+      "line": "김구 왼쪽 / 빈 의자 오른쪽, 시선 오른쪽",
+      "direction": "left-to-right",
+      "eyeline": "김구 왼쪽 / 빈 의자 오른쪽, 시선 오른쪽"
+    },
+    "camera": "hold 2초 → 빠른 push-in 0.7초 → hold",
+    "motion": [
+      {
+        "layer": "hand",
+        "move": "의자 등받이 위에서 멈춤 0.5",
+        "speed": 0.5
+      },
+      {
+        "layer": "dust",
+        "move": "빛줄기 속 흐름 1.0",
+        "speed": 1.0
+      }
+    ],
+    "transition": "hard cut (썸네일 0.0~0.8초 뒤 글자 페이드아웃, 매치 컷)",
+    "on_screen": "낡은 나무 의자 등받이에 닿을 듯 멈춘 손",
+    "narration": "문지기를 자처했던 사람이,",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "KIMGU"
+      ],
+      "place": "OFFICE",
+      "props": [
+        "CHAIR:empty"
+      ],
+      "prev": null
+    },
+    "include": "hand in dark grey suit sleeve, worn wooden chair back, dim office window light",
+    "exclude": "modern smartphone, LED sign, modern car, Joseon gat, gonryongpo, Japanese military uniform, text, logo, watermark, photo, 3d",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, hand in dark grey suit sleeve, worn wooden chair back, dim office window light, ECU shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 2,
+    "t": 4.0,
+    "beat": "hook",
+    "size": "CU",
+    "angle": "eye",
+    "intent": "결심한 얼굴로 훅의 역설을 인물에게 연결한다",
+    "axis": {
+      "line": "김구 왼쪽, 시선 오른쪽 의자 방향",
+      "direction": "left-to-right",
+      "eyeline": "김구 왼쪽, 시선 오른쪽 의자 방향"
+    },
+    "camera": "hold",
+    "motion": [
+      {
+        "layer": "face",
+        "move": "눈 깜빡임, 턱 굳힘 0.5",
+        "speed": 0.5
+      },
+      {
+        "layer": "coat",
+        "move": "미세 흔들림 0.5",
+        "speed": 0.5
+      }
+    ],
+    "transition": "cut on action (손이 닿는 순간)",
+    "on_screen": "김구의 얼굴 클로즈업, 의자를 바라봄",
+    "narration": "아무도 맡으려 하지 않던 정부의 맨 앞자리에 앉았다.",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "KIMGU"
+      ],
+      "place": "OFFICE",
+      "props": [
+        "CHAIR:empty"
+      ],
+      "prev": 1
+    },
+    "include": "50-year-old Korean man, round face, short black hair parted left, dark grey 1920s three-piece suit #3A3F4A, white shirt, dark tie, determined expression, looking right",
+    "exclude": "modern smartphone, LED sign, modern car, Joseon gat, gonryongpo, Japanese military uniform, text, logo, watermark, photo, 3d",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, 50-year-old Korean man, round face, short black hair parted left, dark grey 1920s three-piece suit #3A3F4A, white shirt, dark tie, determined expression, looking right, CU shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 3,
+    "t": 8.0,
+    "beat": "who-where",
+    "size": "WS",
+    "angle": "eye",
+    "intent": "1926년 상하이 임시정부 사무실의 작고 낡은 규모를 한 번에 보여준다",
+    "axis": {
+      "line": "사무실 왼쪽 문 / 오른쪽 회의 탁자",
+      "direction": "left-to-right",
+      "eyeline": "사무실 왼쪽 문 / 오른쪽 회의 탁자"
+    },
+    "camera": "hold",
+    "motion": [
+      {
+        "layer": "curtain",
+        "move": "흔들림 0.7",
+        "speed": 0.7
+      },
+      {
+        "layer": "papers",
+        "move": "미세 들썩임 0.5",
+        "speed": 0.5
+      }
+    ],
+    "transition": "J컷 (거리 소리 0.7초 먼저)",
+    "on_screen": "좁은 사무실 전경, 작은 명조 카드 '1926년 12월 · 상하이'",
+    "narration": "1919년 상하이에 도착한 김구는",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "KIMGU",
+        "OFFICIALS"
+      ],
+      "place": "OFFICE",
+      "props": [
+        "DESK",
+        "PAPERS"
+      ],
+      "prev": 2
+    },
+    "include": "small 1920s Shanghai office interior, wooden desks, paper stacks, winter window light",
+    "exclude": "modern smartphone, LED sign, modern car, Joseon gat, gonryongpo, Japanese military uniform, text, logo, watermark, photo, 3d",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, small 1920s Shanghai office interior, wooden desks, paper stacks, winter window light, WS shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 4,
+    "t": 12.0,
+    "beat": "who-where",
+    "size": "MS",
+    "angle": "eye",
+    "intent": "파수를 자청하는 행동으로 김구의 출발점을 보여준다",
+    "axis": {
+      "line": "김구 왼쪽에서 오른쪽 안창호 쪽을 봄",
+      "direction": "left-to-right",
+      "eyeline": "김구 왼쪽에서 오른쪽 안창호 쪽을 봄"
+    },
+    "camera": "hold",
+    "motion": [
+      {
+        "layer": "arm",
+        "move": "가슴에 손 얹음 0.6",
+        "speed": 0.6
+      },
+      {
+        "layer": "officials",
+        "move": "고개 돌림 0.5",
+        "speed": 0.5
+      }
+    ],
+    "transition": "hard cut",
+    "on_screen": "젊은 김구가 문 옆에 서서 자청하는 장면 (1919년 회상, 색조 약간 밝게)",
+    "narration": "임시정부의 파수를 맡게 해 달라고 했다.",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "KIMGU_YOUNG"
+      ],
+      "place": "GATE",
+      "props": [
+        "DOOR"
+      ],
+      "prev": 3
+    },
+    "include": "younger Korean man in dark 1910s suit standing by office door, hand on chest",
+    "exclude": "modern smartphone, LED sign, modern car, Joseon gat, gonryongpo, Japanese military uniform, text, logo, watermark, photo, 3d",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, younger Korean man in dark 1910s suit standing by office door, hand on chest, MS shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 5,
+    "t": 16.0,
+    "beat": "who-where",
+    "size": "CU",
+    "angle": "eye",
+    "intent": "경무국장이라는 직책을 소품으로 각인한다",
+    "axis": {
+      "line": "열쇠뭉치 중앙, 시선 없음",
+      "direction": "left-to-right",
+      "eyeline": "열쇠뭉치 중앙, 시선 없음"
+    },
+    "camera": "hold",
+    "motion": [
+      {
+        "layer": "keys",
+        "move": "살짝 흔들림 0.6",
+        "speed": 0.6
+      },
+      {
+        "layer": "light",
+        "move": "깜빡임 0.8",
+        "speed": 0.8
+      }
+    ],
+    "transition": "match cut (문고리 원형 → 열쇠 고리 원형)",
+    "on_screen": "열쇠뭉치와 장부를 든 손 클로즈업",
+    "narration": "그래서 맡은 자리가 경무국장이었다.",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "KIMGU_YOUNG"
+      ],
+      "place": "GATE",
+      "props": [
+        "KEYS",
+        "LEDGER"
+      ],
+      "prev": 4
+    },
+    "include": "hand holding iron key ring and blank ledger, dark suit sleeve, no readable text",
+    "exclude": "modern smartphone, LED sign, modern car, Joseon gat, gonryongpo, Japanese military uniform, text, logo, watermark, photo, 3d",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, hand holding iron key ring and blank ledger, dark suit sleeve, no readable text, CU shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 6,
+    "t": 19.5,
+    "beat": "background",
+    "size": "MS",
+    "angle": "eye",
+    "intent": "문 앞을 지키는 일상 행동으로 '문지기' 비유를 몸으로 보여준다",
+    "axis": {
+      "line": "김구 왼쪽, 문 오른쪽, 출입자 오른쪽→왼쪽",
+      "direction": "left-to-right",
+      "eyeline": "김구 왼쪽, 문 오른쪽, 출입자 오른쪽→왼쪽"
+    },
+    "camera": "hold",
+    "motion": [
+      {
+        "layer": "body",
+        "move": "한 걸음 비켜섬 0.6",
+        "speed": 0.6
+      },
+      {
+        "layer": "door",
+        "move": "열리고 닫힘 0.8",
+        "speed": 0.8
+      }
+    ],
+    "transition": "hard cut",
+    "on_screen": "문 옆에서 출입자를 확인하고 길을 내주는 김구",
+    "narration": "문 앞을 지키는 일이었다.",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "KIMGU_YOUNG",
+        "OFFICIALS"
+      ],
+      "place": "GATE",
+      "props": [
+        "DOOR",
+        "LEDGER"
+      ],
+      "prev": 5
+    },
+    "include": "Korean man by wooden door checking blank ledger, officials passing",
+    "exclude": "modern smartphone, LED sign, modern car, Joseon gat, gonryongpo, Japanese military uniform, text, logo, watermark, photo, 3d",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, Korean man by wooden door checking blank ledger, officials passing, MS shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 7,
+    "t": 23.0,
+    "beat": "background",
+    "size": "WS",
+    "angle": "high",
+    "intent": "흔들리는 정부의 위축감을 하이 앵글과 넓은 여백으로 보여준다",
+    "axis": {
+      "line": "탁자 중앙, 인물들 흩어짐, 시선 서로 엇갈림",
+      "direction": "left-to-right",
+      "eyeline": "탁자 중앙, 인물들 흩어짐, 시선 서로 엇갈림"
+    },
+    "camera": "hold",
+    "motion": [
+      {
+        "layer": "papers",
+        "move": "흩날림 0.8",
+        "speed": 0.8
+      },
+      {
+        "layer": "lamp",
+        "move": "흔들림 0.7",
+        "speed": 0.7
+      }
+    ],
+    "transition": "L컷 (문 닫히는 소리 꼬리)",
+    "on_screen": "텅 빈 회의실, 흩어진 서류, 하이 앵글",
+    "narration": "그런데 정부는 자꾸 흔들렸다.",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "OFFICIALS"
+      ],
+      "place": "MEETING",
+      "props": [
+        "PAPERS",
+        "DESK"
+      ],
+      "prev": 6
+    },
+    "include": "empty 1920s meeting room from high angle, scattered blank papers, long table",
+    "exclude": "modern smartphone, LED sign, modern car, Joseon gat, gonryongpo, Japanese military uniform, text, logo, watermark, photo, 3d",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, empty 1920s meeting room from high angle, scattered blank papers, long table, WS shot, high angle, lower quarter simple empty"
+  },
+  {
+    "n": 8,
+    "t": 27.0,
+    "beat": "background",
+    "size": "MS",
+    "angle": "eye",
+    "intent": "상하이에서 버틴 세월을 계절 변화로 압축한다",
+    "axis": {
+      "line": "창 왼쪽, 김구 오른쪽, 시선 창밖 왼쪽",
+      "direction": "left-to-right",
+      "eyeline": "창 왼쪽, 김구 오른쪽, 시선 창밖 왼쪽"
+    },
+    "camera": "hold 1.5초 → 빠른 tilt 0.7초 → hold",
+    "motion": [
+      {
+        "layer": "season light",
+        "move": "창빛 색 변화 1.0",
+        "speed": 1.0
+      },
+      {
+        "layer": "coat",
+        "move": "흔들림 0.5",
+        "speed": 0.5
+      }
+    ],
+    "transition": "hard cut",
+    "on_screen": "창가 김구, 창밖 계절 빛이 바뀌는 몽타주 첫 컷",
+    "narration": "그해로 임시정부는 상하이에서 일곱 해째를 맞고 있었다.",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "KIMGU"
+      ],
+      "place": "OFFICE",
+      "props": [
+        "WINDOW"
+      ],
+      "prev": 7
+    },
+    "include": "Korean man in dark suit by office window, changing seasonal light, Shanghai rooftops",
+    "exclude": "modern smartphone, LED sign, modern car, Joseon gat, gonryongpo, Japanese military uniform, text, logo, watermark, photo, 3d",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, Korean man in dark suit by office window, changing seasonal light, Shanghai rooftops, MS shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 9,
+    "t": 31.5,
+    "beat": "inciting",
+    "size": "MCU",
+    "angle": "eye",
+    "intent": "탄핵과 체제 전환의 충격을 얼굴 반응으로 보여준다",
+    "axis": {
+      "line": "인물들 왼쪽→오른쪽 시선, 문서 오른쪽",
+      "direction": "left-to-right",
+      "eyeline": "인물들 왼쪽→오른쪽 시선, 문서 오른쪽"
+    },
+    "camera": "hold 1초 → 빠른 push-in 0.7초 → hold",
+    "motion": [
+      {
+        "layer": "face",
+        "move": "놀람 0.6",
+        "speed": 0.6
+      },
+      {
+        "layer": "paper",
+        "move": "탁자에 놓임 0.8",
+        "speed": 0.8
+      }
+    ],
+    "transition": "J컷 (종이 넘기는 소리 먼저)",
+    "on_screen": "문서를 받아 든 관리의 놀란 얼굴, 작은 명조 카드 '1925년'",
+    "narration": "1925년 대통령 이승만이 탄핵되고,",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "OFFICIALS"
+      ],
+      "place": "MEETING",
+      "props": [
+        "DOCUMENT"
+      ],
+      "prev": 8
+    },
+    "include": "Korean official in 1920s suit holding blank document, shocked expression",
+    "exclude": "modern smartphone, LED sign, modern car, Joseon gat, gonryongpo, Japanese military uniform, text, logo, watermark, photo, 3d",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, Korean official in 1920s suit holding blank document, shocked expression, MCU shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 10,
+    "t": 35.5,
+    "beat": "inciting",
+    "size": "MS",
+    "angle": "eye",
+    "intent": "국무령제라는 새 체제를 회의 행동으로 설명한다",
+    "axis": {
+      "line": "이동녕 왼쪽, 관리들 오른쪽, 시선 왼쪽",
+      "direction": "left-to-right",
+      "eyeline": "이동녕 왼쪽, 관리들 오른쪽, 시선 왼쪽"
+    },
+    "camera": "hold",
+    "motion": [
+      {
+        "layer": "arm",
+        "move": "문서 가리킴 0.6",
+        "speed": 0.6
+      },
+      {
+        "layer": "heads",
+        "move": "끄덕임 0.5",
+        "speed": 0.5
+      }
+    ],
+    "transition": "hard cut",
+    "on_screen": "회의 탁자에서 새 체제를 논의하는 관리들",
+    "narration": "지도 체제는 국무령제로 바뀌었다.",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "YI_DONGNYEONG",
+        "OFFICIALS"
+      ],
+      "place": "MEETING",
+      "props": [
+        "DESK",
+        "DOCUMENT"
+      ],
+      "prev": 9
+    },
+    "include": "older Korean man, slim face, grey-streaked hair, black durumagi coat #22252B over white hanbok, pointing at blank document, officials around table",
+    "exclude": "modern smartphone, LED sign, modern car, Joseon gat, gonryongpo, Japanese military uniform, text, logo, watermark, photo, 3d",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, older Korean man, slim face, grey-streaked hair, black durumagi coat #22252B over white hanbok, pointing at blank document, officials around table, MS shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 11,
+    "t": 39.5,
+    "beat": "rising",
+    "size": "WS",
+    "angle": "eye",
+    "intent": "뽑혀도 오지 않는 지도부의 공백을 빈자리들로 보여준다",
+    "axis": {
+      "line": "빈 의자들 중앙, 문 오른쪽",
+      "direction": "left-to-right",
+      "eyeline": "빈 의자들 중앙, 문 오른쪽"
+    },
+    "camera": "hold",
+    "motion": [
+      {
+        "layer": "door",
+        "move": "열렸다 닫힘 0.8",
+        "speed": 0.8
+      },
+      {
+        "layer": "dust",
+        "move": "흐름 1.0",
+        "speed": 1.0
+      }
+    ],
+    "transition": "hard cut",
+    "on_screen": "아무도 앉지 않은 의자들이 늘어선 회의실",
+    "narration": "하지만 국무령으로 뽑힌 사람들은 내각을 꾸리지 못하거나,",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "OFFICIALS"
+      ],
+      "place": "MEETING",
+      "props": [
+        "CHAIR:empty"
+      ],
+      "prev": 10
+    },
+    "include": "row of empty wooden chairs in dim meeting room, one door ajar",
+    "exclude": "modern smartphone, LED sign, modern car, Joseon gat, gonryongpo, Japanese military uniform, text, logo, watermark, photo, 3d",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, row of empty wooden chairs in dim meeting room, one door ajar, WS shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 12,
+    "t": 43.5,
+    "beat": "rising",
+    "size": "MS",
+    "angle": "eye",
+    "intent": "취임하지 않음·물러남을 떠나는 뒷모습으로 압축한다",
+    "axis": {
+      "line": "인물 오른쪽으로 퇴장, 남은 이들 왼쪽에서 봄",
+      "direction": "rightward exit (departure)",
+      "eyeline": "인물 오른쪽으로 퇴장, 남은 이들 왼쪽에서 봄"
+    },
+    "camera": "hold",
+    "motion": [
+      {
+        "layer": "figure",
+        "move": "걸어 나감 0.9",
+        "speed": 0.9
+      },
+      {
+        "layer": "coat",
+        "move": "흔들림 0.8",
+        "speed": 0.8
+      }
+    ],
+    "transition": "cut on action (문이 닫히는 중)",
+    "on_screen": "서류 가방을 들고 나가는 인물의 뒷모습",
+    "narration": "취임하지 않거나, 곧 물러났다.",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "OFFICIALS"
+      ],
+      "place": "MEETING",
+      "props": [
+        "BRIEFCASE",
+        "DOOR"
+      ],
+      "prev": 11
+    },
+    "include": "Korean official from behind leaving office with briefcase, 1920s suit",
+    "exclude": "modern smartphone, LED sign, modern car, Joseon gat, gonryongpo, Japanese military uniform, text, logo, watermark, photo, 3d",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, Korean official from behind leaving office with briefcase, 1920s suit, MS shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 13,
+    "t": 47.0,
+    "beat": "rising",
+    "size": "ECU",
+    "angle": "high",
+    "intent": "빈 의자 하나로 공백의 절정을 보여준다",
+    "axis": {
+      "line": "의자 중앙, 시선 없음",
+      "direction": "left-to-right",
+      "eyeline": "의자 중앙, 시선 없음"
+    },
+    "camera": "hold",
+    "motion": [
+      {
+        "layer": "dust",
+        "move": "빛줄기 속 흐름 1.0",
+        "speed": 1.0
+      },
+      {
+        "layer": "shadow",
+        "move": "미세 이동 0.4",
+        "speed": 0.4
+      }
+    ],
+    "transition": "hard cut",
+    "on_screen": "먼지 빛줄기 속 빈 의자 익스트림 클로즈업",
+    "narration": "빈 의자만 남았다.",
+    "tts": null,
+    "refs": {
+      "chars": [],
+      "place": "MEETING",
+      "props": [
+        "CHAIR:empty"
+      ],
+      "prev": 12
+    },
+    "include": "single empty worn wooden chair, dust in window light beam",
+    "exclude": "modern smartphone, LED sign, modern car, Joseon gat, gonryongpo, Japanese military uniform, text, logo, watermark, photo, 3d",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, single empty worn wooden chair, dust in window light beam, ECU shot, high angle, lower quarter simple empty"
+  },
+  {
+    "n": 14,
+    "t": 50.0,
+    "beat": "rising",
+    "size": "MS",
+    "angle": "eye",
+    "intent": "이동녕의 추천이라는 전환 행동을 보여준다",
+    "axis": {
+      "line": "이동녕 왼쪽, 김구 오른쪽, 서로 마주 봄",
+      "direction": "left-to-right",
+      "eyeline": "이동녕 왼쪽, 김구 오른쪽, 서로 마주 봄"
+    },
+    "camera": "hold 1초 → 빠른 push-in 0.7초 → hold",
+    "motion": [
+      {
+        "layer": "arm",
+        "move": "김구 쪽으로 손 내밂 0.6",
+        "speed": 0.6
+      },
+      {
+        "layer": "kim",
+        "move": "고개 듦 0.5",
+        "speed": 0.5
+      }
+    ],
+    "transition": "J컷 (의자 끄는 소리 먼저)",
+    "on_screen": "이동녕이 김구에게 손을 내미는 장면, 작은 명조 카드 '1926년 12월'",
+    "narration": "1926년 12월, 임시의정원 의장 이동녕이 김구를 추천했다.",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "YI_DONGNYEONG",
+        "KIMGU"
+      ],
+      "place": "OFFICE",
+      "props": [
+        "DESK"
+      ],
+      "prev": 13
+    },
+    "include": "older Korean man, slim face, grey-streaked hair, black durumagi coat #22252B over white hanbok reaching hand toward 50-year-old Korean man, round face, short black hair parted left, dark grey 1920s three-piece suit #3A3F4A, white shirt, dark tie",
+    "exclude": "modern smartphone, LED sign, modern car, Joseon gat, gonryongpo, Japanese military uniform, text, logo, watermark, photo, 3d",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, older Korean man, slim face, grey-streaked hair, black durumagi coat #22252B over white hanbok reaching hand toward 50-year-old Korean man, round face, short black hair parted left, dark grey 1920s three-piece suit #3A3F4A, white shirt, dark tie, MS shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 15,
+    "t": 54.5,
+    "beat": "rising",
+    "size": "CU",
+    "angle": "eye",
+    "intent": "사양과 망설임의 감정 변화를 클로즈업으로 보여준다",
+    "axis": {
+      "line": "김구 오른쪽, 시선 왼쪽 아래",
+      "direction": "left-to-right",
+      "eyeline": "김구 오른쪽, 시선 왼쪽 아래"
+    },
+    "camera": "hold",
+    "motion": [
+      {
+        "layer": "face",
+        "move": "눈 내리깔음 0.5",
+        "speed": 0.5
+      },
+      {
+        "layer": "hand",
+        "move": "손사래 0.6",
+        "speed": 0.6
+      }
+    ],
+    "transition": "hard cut",
+    "on_screen": "손을 내저으며 고개 숙이는 김구 클로즈업",
+    "narration": "한 차례 사양했다고 전해지지만,",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "KIMGU"
+      ],
+      "place": "OFFICE",
+      "props": [],
+      "prev": 14
+    },
+    "include": "50-year-old Korean man, round face, short black hair parted left, dark grey 1920s three-piece suit #3A3F4A, white shirt, dark tie, bowing head, waving hand modestly, hesitant expression",
+    "exclude": "modern smartphone, LED sign, modern car, Joseon gat, gonryongpo, Japanese military uniform, text, logo, watermark, photo, 3d",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, 50-year-old Korean man, round face, short black hair parted left, dark grey 1920s three-piece suit #3A3F4A, white shirt, dark tie, bowing head, waving hand modestly, hesitant expression, CU shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 16,
+    "t": 58.0,
+    "beat": "turn",
+    "size": "MCU",
+    "angle": "low",
+    "intent": "받아들이는 결심을 로우 앵글로 위엄 있게 보여준다",
+    "axis": {
+      "line": "김구 중앙 왼쪽 1/3, 시선 오른쪽 위",
+      "direction": "left-to-right",
+      "eyeline": "김구 중앙 왼쪽 1/3, 시선 오른쪽 위"
+    },
+    "camera": "hold 1.5초 → 빠른 push-in 0.7초 → hold",
+    "motion": [
+      {
+        "layer": "head",
+        "move": "천천히 듦 0.5 (슬로우 0.5배)",
+        "speed": 0.6
+      },
+      {
+        "layer": "coat",
+        "move": "흔들림 0.5",
+        "speed": 0.5
+      }
+    ],
+    "transition": "hard cut",
+    "on_screen": "고개를 드는 김구, 로우 앵글, 넓은 여백",
+    "narration": "거듭된 요청 끝에 그는 받아들였다.",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "KIMGU"
+      ],
+      "place": "OFFICE",
+      "props": [],
+      "prev": 15
+    },
+    "include": "50-year-old Korean man, round face, short black hair parted left, dark grey 1920s three-piece suit #3A3F4A, white shirt, dark tie, low angle, resolute expression, large negative space",
+    "exclude": "modern smartphone, LED sign, modern car, Joseon gat, gonryongpo, Japanese military uniform, text, logo, watermark, photo, 3d",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, 50-year-old Korean man, round face, short black hair parted left, dark grey 1920s three-piece suit #3A3F4A, white shirt, dark tie, low angle, resolute expression, large negative space, MCU shot, low angle, lower quarter simple empty"
+  },
+  {
+    "n": 17,
+    "t": 62.0,
+    "beat": "turn",
+    "size": "WS",
+    "angle": "eye",
+    "intent": "취임 장면의 규모와 엄숙함을 와이드로 보여준다",
+    "axis": {
+      "line": "김구 왼쪽, 관리들 오른쪽, 시선 김구 쪽",
+      "direction": "left-to-right",
+      "eyeline": "김구 왼쪽, 관리들 오른쪽, 시선 김구 쪽"
+    },
+    "camera": "hold",
+    "motion": [
+      {
+        "layer": "officials",
+        "move": "일어서기 0.7",
+        "speed": 0.7
+      },
+      {
+        "layer": "papers",
+        "move": "정돈 0.5",
+        "speed": 0.5
+      }
+    ],
+    "transition": "L컷 (정적의 꼬리)",
+    "on_screen": "회의실, 김구가 상석으로 걸어가는 전경, 작은 명조 카드 '12월 14일'",
+    "narration": "12월 14일, 쉰 살의 김구가 국무령에 취임했다.",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "KIMGU",
+        "OFFICIALS",
+        "YI_DONGNYEONG"
+      ],
+      "place": "MEETING",
+      "props": [
+        "CHAIR",
+        "DESK"
+      ],
+      "prev": 16
+    },
+    "include": "50-year-old Korean man, round face, short black hair parted left, dark grey 1920s three-piece suit #3A3F4A, white shirt, dark tie walking to head chair, officials standing, solemn meeting room",
+    "exclude": "modern smartphone, LED sign, modern car, Joseon gat, gonryongpo, Japanese military uniform, text, logo, watermark, photo, 3d",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, 50-year-old Korean man, round face, short black hair parted left, dark grey 1920s three-piece suit #3A3F4A, white shirt, dark tie walking to head chair, officials standing, solemn meeting room, WS shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 18,
+    "t": 66.5,
+    "beat": "result",
+    "size": "MS",
+    "angle": "eye",
+    "intent": "대표의 자리가 채워졌음을 앉는 행동으로 확정한다",
+    "axis": {
+      "line": "김구 왼쪽, 탁자 오른쪽으로 뻗음",
+      "direction": "left-to-right",
+      "eyeline": "김구 왼쪽, 탁자 오른쪽으로 뻗음"
+    },
+    "camera": "hold",
+    "motion": [
+      {
+        "layer": "body",
+        "move": "앉음 0.6",
+        "speed": 0.6
+      },
+      {
+        "layer": "hands",
+        "move": "탁자에 얹음 0.5",
+        "speed": 0.5
+      }
+    ],
+    "transition": "cut on action (앉는 동작 중간)",
+    "on_screen": "상석에 앉아 탁자에 두 손을 얹는 김구",
+    "narration": "나라를 잃은 망명정부였지만,",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "KIMGU"
+      ],
+      "place": "MEETING",
+      "props": [
+        "CHAIR",
+        "DESK"
+      ],
+      "prev": 17
+    },
+    "include": "50-year-old Korean man, round face, short black hair parted left, dark grey 1920s three-piece suit #3A3F4A, white shirt, dark tie, sitting at head of long table, hands on table",
+    "exclude": "modern smartphone, LED sign, modern car, Joseon gat, gonryongpo, Japanese military uniform, text, logo, watermark, photo, 3d",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, 50-year-old Korean man, round face, short black hair parted left, dark grey 1920s three-piece suit #3A3F4A, white shirt, dark tie, sitting at head of long table, hands on table, MS shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 19,
+    "t": 70.0,
+    "beat": "result",
+    "size": "CU",
+    "angle": "eye",
+    "intent": "비어 있을 수 없었다는 책임감을 표정으로 보여준다",
+    "axis": {
+      "line": "김구 중앙, 시선 정면 오른쪽",
+      "direction": "left-to-right",
+      "eyeline": "김구 중앙, 시선 정면 오른쪽"
+    },
+    "camera": "hold",
+    "motion": [
+      {
+        "layer": "face",
+        "move": "눈 깜빡임, 입 굳힘 0.5",
+        "speed": 0.5
+      },
+      {
+        "layer": "lamp",
+        "move": "깜빡임 0.7",
+        "speed": 0.7
+      }
+    ],
+    "transition": "hard cut",
+    "on_screen": "정면을 응시하는 김구 클로즈업",
+    "narration": "그 대표의 자리는 비어 있을 수 없었다.",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "KIMGU"
+      ],
+      "place": "MEETING",
+      "props": [],
+      "prev": 18
+    },
+    "include": "50-year-old Korean man, round face, short black hair parted left, dark grey 1920s three-piece suit #3A3F4A, white shirt, dark tie, close-up, steady gaze, lamp light",
+    "exclude": "modern smartphone, LED sign, modern car, Joseon gat, gonryongpo, Japanese military uniform, text, logo, watermark, photo, 3d",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, 50-year-old Korean man, round face, short black hair parted left, dark grey 1920s three-piece suit #3A3F4A, white shirt, dark tie, close-up, steady gaze, lamp light, CU shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 20,
+    "t": 73.5,
+    "beat": "result",
+    "size": "MS",
+    "angle": "eye",
+    "intent": "권력을 나누는 행동을 서류 건네기로 보여준다",
+    "axis": {
+      "line": "김구 왼쪽, 관리들 오른쪽, 서류 왼쪽→오른쪽 이동",
+      "direction": "left-to-right",
+      "eyeline": "김구 왼쪽, 관리들 오른쪽, 서류 왼쪽→오른쪽 이동"
+    },
+    "camera": "hold 1초 → 빠른 truck 0.8초 → hold",
+    "motion": [
+      {
+        "layer": "papers",
+        "move": "건네짐 0.8",
+        "speed": 0.8
+      },
+      {
+        "layer": "arms",
+        "move": "받음 0.6",
+        "speed": 0.6
+      }
+    ],
+    "transition": "hard cut",
+    "on_screen": "김구가 관리들에게 서류를 나눠 건네는 장면",
+    "narration": "그리고 그는 권력을 혼자 쥐지 않았다.",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "KIMGU",
+        "OFFICIALS"
+      ],
+      "place": "MEETING",
+      "props": [
+        "DOCUMENT"
+      ],
+      "prev": 19
+    },
+    "include": "50-year-old Korean man, round face, short black hair parted left, dark grey 1920s three-piece suit #3A3F4A, white shirt, dark tie handing blank documents to officials around table",
+    "exclude": "modern smartphone, LED sign, modern car, Joseon gat, gonryongpo, Japanese military uniform, text, logo, watermark, photo, 3d",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, 50-year-old Korean man, round face, short black hair parted left, dark grey 1920s three-piece suit #3A3F4A, white shirt, dark tie handing blank documents to officials around table, MS shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 21,
+    "t": 77.0,
+    "beat": "result",
+    "size": "WS",
+    "angle": "topdown",
+    "intent": "여럿이 둘러앉은 원형 구도로 집단 지도를 시각화한다",
+    "axis": {
+      "line": "탁자 중앙, 인물들 원형 배치",
+      "direction": "left-to-right",
+      "eyeline": "탁자 중앙, 인물들 원형 배치"
+    },
+    "camera": "hold",
+    "motion": [
+      {
+        "layer": "heads",
+        "move": "끄덕임 0.5",
+        "speed": 0.5
+      },
+      {
+        "layer": "papers",
+        "move": "탁자 위 이동 0.6",
+        "speed": 0.6
+      }
+    ],
+    "transition": "hard cut",
+    "on_screen": "탑다운으로 본 둥글게 둘러앉은 회의, 작은 명조 카드 '1927년 3월'",
+    "narration": "이듬해 3월, 국무령제를 국무위원제로 바꿔",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "KIMGU",
+        "OFFICIALS"
+      ],
+      "place": "MEETING",
+      "props": [
+        "DESK",
+        "DOCUMENT"
+      ],
+      "prev": 20
+    },
+    "include": "top-down view of officials seated around round table, blank papers",
+    "exclude": "modern smartphone, LED sign, modern car, Joseon gat, gonryongpo, Japanese military uniform, text, logo, watermark, photo, 3d",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, top-down view of officials seated around round table, blank papers, WS shot, topdown angle, lower quarter simple empty"
+  },
+  {
+    "n": 22,
+    "t": 80.5,
+    "beat": "result",
+    "size": "MS",
+    "angle": "eye",
+    "intent": "함께 책임지는 체제를 공동 서명 행동으로 보여준다",
+    "axis": {
+      "line": "관리들 왼쪽→오른쪽, 시선 문서 중앙",
+      "direction": "left-to-right",
+      "eyeline": "관리들 왼쪽→오른쪽, 시선 문서 중앙"
+    },
+    "camera": "hold",
+    "motion": [
+      {
+        "layer": "hands",
+        "move": "차례로 펜 듦 0.7",
+        "speed": 0.7
+      },
+      {
+        "layer": "paper",
+        "move": "회전 0.6",
+        "speed": 0.6
+      }
+    ],
+    "transition": "cut on action (펜이 닿는 순간)",
+    "on_screen": "여러 손이 차례로 문서에 서명하는 장면 (글자 없음)",
+    "narration": "여럿이 함께 책임지는 체제로 고쳤다.",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "OFFICIALS"
+      ],
+      "place": "MEETING",
+      "props": [
+        "DOCUMENT",
+        "PEN"
+      ],
+      "prev": 21
+    },
+    "include": "multiple hands signing blank document in turn, 1920s suit sleeves, no readable text",
+    "exclude": "modern smartphone, LED sign, modern car, Joseon gat, gonryongpo, Japanese military uniform, text, logo, watermark, photo, 3d",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, multiple hands signing blank document in turn, 1920s suit sleeves, no readable text, MS shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 23,
+    "t": 83.5,
+    "beat": "ending",
+    "size": "CU",
+    "angle": "low",
+    "intent": "마지막 교훈 앞 감정의 정점을 역광 클로즈업으로 만든다",
+    "axis": {
+      "line": "김구 왼쪽 1/3, 시선 오른쪽 문 방향",
+      "direction": "left-to-right",
+      "eyeline": "김구 왼쪽 1/3, 시선 오른쪽 문 방향"
+    },
+    "camera": "hold",
+    "motion": [
+      {
+        "layer": "face",
+        "move": "미소 없이 고개 끄덕임 0.4 (슬로우 0.5배)",
+        "speed": 0.6
+      },
+      {
+        "layer": "curtain",
+        "move": "흔들림 0.6",
+        "speed": 0.6
+      }
+    ],
+    "transition": "hard cut",
+    "on_screen": "역광 속 김구 클로즈업, 문 쪽을 바라봄",
+    "narration": "문지기는 문을 지킨 것이 아니었다.",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "KIMGU"
+      ],
+      "place": "GATE",
+      "props": [
+        "DOOR"
+      ],
+      "prev": 22
+    },
+    "include": "50-year-old Korean man, round face, short black hair parted left, dark grey 1920s three-piece suit #3A3F4A, white shirt, dark tie, backlit close-up looking toward door, quiet resolve",
+    "exclude": "modern smartphone, LED sign, modern car, Joseon gat, gonryongpo, Japanese military uniform, text, logo, watermark, photo, 3d",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, 50-year-old Korean man, round face, short black hair parted left, dark grey 1920s three-piece suit #3A3F4A, white shirt, dark tie, backlit close-up looking toward door, quiet resolve, CU shot, low angle, lower quarter simple empty"
+  },
+  {
+    "n": 24,
+    "t": 86.5,
+    "beat": "ending",
+    "size": "WS",
+    "angle": "eye",
+    "intent": "집 전체를 지켰다는 마지막 문장을 공간 전체로 확장한다",
+    "axis": {
+      "line": "사무실 전체, 김구 왼쪽 작게, 문 오른쪽",
+      "direction": "left-to-right",
+      "eyeline": "사무실 전체, 김구 왼쪽 작게, 문 오른쪽"
+    },
+    "camera": "hold 1초 → 빠른 pull-out 0.9초 → hold",
+    "motion": [
+      {
+        "layer": "lamp",
+        "move": "따뜻하게 밝아짐 0.6",
+        "speed": 0.6
+      },
+      {
+        "layer": "officials",
+        "move": "자리 잡음 0.5",
+        "speed": 0.5
+      }
+    ],
+    "transition": "hard cut",
+    "on_screen": "불 켜진 사무실 전경으로 풀아웃, 김구는 작게 왼쪽",
+    "narration": "무너지려는 집 자체를 지켰다.",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "KIMGU",
+        "OFFICIALS"
+      ],
+      "place": "OFFICE",
+      "props": [
+        "DESK",
+        "LAMP"
+      ],
+      "prev": 23
+    },
+    "include": "warm lit small office wide shot, officials working, man standing by door",
+    "exclude": "modern smartphone, LED sign, modern car, Joseon gat, gonryongpo, Japanese military uniform, text, logo, watermark, photo, 3d",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, warm lit small office wide shot, officials working, man standing by door, WS shot, eye angle, lower quarter simple empty"
+  }
+]
