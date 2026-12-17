@@ -1,0 +1,1076 @@
+[
+  {
+    "n": 1,
+    "t": 0.0,
+    "beat": "hook",
+    "size": "ECU",
+    "angle": "eye",
+    "intent": "닫히는 문 하나로 판사 자리가 막힌 역설을 대사 없이 보여준다",
+    "axis": {
+      "line": "문 중앙, 손잡이 오른쪽, 시선 없음",
+      "direction": "neutral",
+      "eyeline": "문 중앙, 손잡이 오른쪽, 시선 없음"
+    },
+    "camera": "hold 2초 → 빠른 push-in 0.7초 → hold",
+    "motion": [
+      {
+        "layer": "door",
+        "move": "천천히 닫힘",
+        "speed": 0.4
+      },
+      {
+        "layer": "light",
+        "move": "문틈 빛 줄어듦",
+        "speed": 0.5
+      }
+    ],
+    "transition": "hard cut (썸네일 0.0~0.8초 뒤 글자 페이드아웃, 매치 컷)",
+    "on_screen": "1950년대 관청의 무거운 나무문이 닫히고 문틈 빛이 사라지는 익스트림 클로즈업",
+    "narration": "판사 자리는 닫혔다.",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "LEETAEYOUNG"
+      ],
+      "place": "COURT_DOOR",
+      "props": [
+        "DOOR"
+      ],
+      "prev": null
+    },
+    "include": "heavy wooden office door closing, thin line of light disappearing, 1950s Korea, extreme close-up",
+    "exclude": "modern smartphone, computer, LED sign, modern car, readable text, logo, watermark, photo, 3d, joseon gat, palace costume, judge wig, gavel, specific portrait likeness",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, heavy wooden office door closing, thin line of light disappearing, 1950s Korea, extreme close-up, ECU shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 2,
+    "t": 3.0,
+    "beat": "hook",
+    "size": "CU",
+    "angle": "eye",
+    "intent": "닫힌 문 앞에서 돌아서는 얼굴로 포기하지 않는 결심을 보여준다",
+    "axis": {
+      "line": "이태영 왼쪽, 시선 오른쪽 다른 문 방향",
+      "direction": "left-to-right",
+      "eyeline": "이태영 왼쪽, 시선 오른쪽 다른 문 방향"
+    },
+    "camera": "hold",
+    "motion": [
+      {
+        "layer": "face",
+        "move": "입술 굳힘",
+        "speed": 0.4
+      },
+      {
+        "layer": "hair",
+        "move": "잔머리 흔들림",
+        "speed": 0.4
+      }
+    ],
+    "transition": "cut on action (문이 닫히는 중)",
+    "on_screen": "닫힌 문 앞에서 고개를 들고 오른쪽을 보는 이태영 클로즈업",
+    "narration": "그래서 그녀는 다른 문을 열었다.",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "LEETAEYOUNG"
+      ],
+      "place": "COURT_DOOR",
+      "props": [
+        "DOOR",
+        "BRIEFCASE"
+      ],
+      "prev": 1
+    },
+    "include": "Korean woman lawyer Lee Tae-young, neat hair bun, navy suit #26324D, cream blouse #EDE3D0, original face, close-up turning right, resolute expression, closed wooden door behind",
+    "exclude": "modern smartphone, computer, LED sign, modern car, readable text, logo, watermark, photo, 3d, joseon gat, palace costume, judge wig, gavel, specific portrait likeness",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, Korean woman lawyer Lee Tae-young, neat hair bun, navy suit #26324D, cream blouse #EDE3D0, original face, close-up turning right, resolute expression, closed wooden door behind, CU shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 3,
+    "t": 6.0,
+    "beat": "who-where",
+    "size": "WS",
+    "angle": "eye",
+    "intent": "광복 이듬해 대학 교정으로 시대와 새 출발을 한 번에 보여준다",
+    "axis": {
+      "line": "이태영 왼쪽에서 오른쪽으로 걸음, 건물 오른쪽",
+      "direction": "left-to-right",
+      "eyeline": "이태영 왼쪽에서 오른쪽으로 걸음, 건물 오른쪽"
+    },
+    "camera": "hold",
+    "motion": [
+      {
+        "layer": "students",
+        "move": "오감",
+        "speed": 0.6
+      },
+      {
+        "layer": "leaves",
+        "move": "흩날림",
+        "speed": 0.7
+      }
+    ],
+    "transition": "J컷 (교정 종소리와 발소리 0.7초 먼저)",
+    "on_screen": "1946년 대학 교정 전경, 작은 명조 카드 '1946년 · 서울대학교 법학과'",
+    "narration": "광복 이듬해인 1946년,",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "LEETAEYOUNG",
+        "STUDENTS"
+      ],
+      "place": "SNU_CAMPUS",
+      "props": [
+        "LAW_BOOK"
+      ],
+      "prev": 2
+    },
+    "include": "1946 Korean university campus wide shot, students in period clothing, woman with law book walking right",
+    "exclude": "modern smartphone, computer, LED sign, modern car, readable text, logo, watermark, photo, 3d, joseon gat, palace costume, judge wig, gavel, specific portrait likeness",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, 1946 Korean university campus wide shot, students in period clothing, woman with law book walking right, WS shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 4,
+    "t": 9.0,
+    "beat": "who-where",
+    "size": "MS",
+    "angle": "eye",
+    "intent": "네 아이의 어머니가 강의실에 앉는 행동으로 늦은 출발을 보여준다",
+    "axis": {
+      "line": "이태영 왼쪽 1/3, 시선 오른쪽 칠판 방향",
+      "direction": "left-to-right",
+      "eyeline": "이태영 왼쪽 1/3, 시선 오른쪽 칠판 방향"
+    },
+    "camera": "hold 1초 → 빠른 push-in 0.6초 → hold",
+    "motion": [
+      {
+        "layer": "hand",
+        "move": "책 펼침",
+        "speed": 0.6
+      },
+      {
+        "layer": "students",
+        "move": "자리 앉음",
+        "speed": 0.5
+      }
+    ],
+    "transition": "hard cut",
+    "on_screen": "남학생들 사이 강의실 자리에 앉아 법서를 펼치는 이태영",
+    "narration": "네 아이의 어머니 이태영은 서울대학교 법학과에 들어갔다.",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "LEETAEYOUNG",
+        "STUDENTS"
+      ],
+      "place": "CLASSROOM",
+      "props": [
+        "LAW_BOOK"
+      ],
+      "prev": 3
+    },
+    "include": "Korean woman lawyer Lee Tae-young, neat hair bun, navy suit #26324D, cream blouse #EDE3D0, original face, sitting in 1946 university classroom among male students, opening law book",
+    "exclude": "modern smartphone, computer, LED sign, modern car, readable text, logo, watermark, photo, 3d, joseon gat, palace costume, judge wig, gavel, specific portrait likeness",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, Korean woman lawyer Lee Tae-young, neat hair bun, navy suit #26324D, cream blouse #EDE3D0, original face, sitting in 1946 university classroom among male students, opening law book, MS shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 5,
+    "t": 14.0,
+    "beat": "background",
+    "size": "MS",
+    "angle": "eye",
+    "intent": "전쟁 중에도 시험지를 마주한 행동으로 멈추지 않은 공부를 보여준다",
+    "axis": {
+      "line": "이태영 왼쪽, 시험지 중앙, 시선 아래",
+      "direction": "left-to-right",
+      "eyeline": "이태영 왼쪽, 시험지 중앙, 시선 아래"
+    },
+    "camera": "hold",
+    "motion": [
+      {
+        "layer": "hand",
+        "move": "펜 움직임",
+        "speed": 0.7
+      },
+      {
+        "layer": "lamp",
+        "move": "빛 흔들림",
+        "speed": 0.5
+      }
+    ],
+    "transition": "hard cut",
+    "on_screen": "등불 아래 시험 답안지를 쓰는 이태영, 작은 명조 카드 '1952년 · 고등고시 사법과'",
+    "narration": "전쟁이 이어지던 1952년,",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "LEETAEYOUNG"
+      ],
+      "place": "EXAM_ROOM",
+      "props": [
+        "EXAM_PAPER",
+        "LAMP"
+      ],
+      "prev": 4
+    },
+    "include": "Korean woman lawyer Lee Tae-young, neat hair bun, navy suit #26324D, cream blouse #EDE3D0, original face, writing exam paper under oil lamp, wartime 1952 Korea, blank paper lines only",
+    "exclude": "modern smartphone, computer, LED sign, modern car, readable text, logo, watermark, photo, 3d, joseon gat, palace costume, judge wig, gavel, specific portrait likeness",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, Korean woman lawyer Lee Tae-young, neat hair bun, navy suit #26324D, cream blouse #EDE3D0, original face, writing exam paper under oil lamp, wartime 1952 Korea, blank paper lines only, MS shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 6,
+    "t": 17.0,
+    "beat": "background",
+    "size": "CU",
+    "angle": "low",
+    "intent": "여성 최초 합격의 순간을 로우 앵글 얼굴로 각인한다",
+    "axis": {
+      "line": "이태영 중앙 왼쪽, 시선 위쪽 합격자 명단 방향",
+      "direction": "left-to-right",
+      "eyeline": "이태영 중앙 왼쪽, 시선 위쪽 합격자 명단 방향"
+    },
+    "camera": "hold",
+    "motion": [
+      {
+        "layer": "face",
+        "move": "숨 고름",
+        "speed": 0.4
+      },
+      {
+        "layer": "paper",
+        "move": "손에서 떨림",
+        "speed": 0.4
+      }
+    ],
+    "transition": "hard cut",
+    "on_screen": "합격 소식을 확인하고 숨을 고르는 이태영 클로즈업, 명단 글자는 읽을 수 없게 흐림",
+    "narration": "여성으로 처음 고등고시 사법과에 합격했다.",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "LEETAEYOUNG"
+      ],
+      "place": "EXAM_ROOM",
+      "props": [
+        "EXAM_PAPER"
+      ],
+      "prev": 5
+    },
+    "include": "Korean woman lawyer Lee Tae-young, neat hair bun, navy suit #26324D, cream blouse #EDE3D0, original face, low angle close-up, relieved expression, blurred notice board behind, no readable text",
+    "exclude": "modern smartphone, computer, LED sign, modern car, readable text, logo, watermark, photo, 3d, joseon gat, palace costume, judge wig, gavel, specific portrait likeness",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, Korean woman lawyer Lee Tae-young, neat hair bun, navy suit #26324D, cream blouse #EDE3D0, original face, low angle close-up, relieved expression, blurred notice board behind, no readable text, CU shot, low angle, lower quarter simple empty"
+  },
+  {
+    "n": 7,
+    "t": 21.0,
+    "beat": "inciting",
+    "size": "WS",
+    "angle": "eye",
+    "intent": "관청 복도의 긴 여백으로 임용을 기다리는 고립을 보여준다",
+    "axis": {
+      "line": "이태영 화면 1/3 지점 작게, 닫힌 문 오른쪽",
+      "direction": "neutral",
+      "eyeline": "이태영 화면 1/3 지점 작게, 닫힌 문 오른쪽"
+    },
+    "camera": "hold",
+    "motion": [
+      {
+        "layer": "shadow",
+        "move": "창빛 이동",
+        "speed": 0.4
+      },
+      {
+        "layer": "coat",
+        "move": "옷자락 흔들림",
+        "speed": 0.4
+      }
+    ],
+    "transition": "hard cut",
+    "on_screen": "긴 관청 복도 끝에 작게 선 이태영과 닫힌 문",
+    "narration": "그러나 판사 임용은 이뤄지지 않았다.",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "LEETAEYOUNG"
+      ],
+      "place": "COURT_DOOR",
+      "props": [
+        "DOOR",
+        "BRIEFCASE"
+      ],
+      "prev": 6
+    },
+    "include": "long 1950s government corridor wide shot, small woman at left third, closed door right, large negative space",
+    "exclude": "modern smartphone, computer, LED sign, modern car, readable text, logo, watermark, photo, 3d, joseon gat, palace costume, judge wig, gavel, specific portrait likeness",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, long 1950s government corridor wide shot, small woman at left third, closed door right, large negative space, WS shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 8,
+    "t": 25.0,
+    "beat": "inciting",
+    "size": "MCU",
+    "angle": "eye",
+    "intent": "전해지는 두 가지 이유를 속삭이는 그림자와 굳은 얼굴로 구분해 전한다",
+    "axis": {
+      "line": "그림자 오른쪽, 이태영 왼쪽, 시선 정면",
+      "direction": "left-to-right",
+      "eyeline": "그림자 오른쪽, 이태영 왼쪽, 시선 정면"
+    },
+    "camera": "hold 1.5초 → 빠른 push-in 0.6초 → hold",
+    "motion": [
+      {
+        "layer": "shadow",
+        "move": "벽에서 움직임",
+        "speed": 0.5
+      },
+      {
+        "layer": "face",
+        "move": "눈빛 굳힘",
+        "speed": 0.4
+      }
+    ],
+    "transition": "J컷 (복도 속삭임 소리 0.5초 먼저)",
+    "on_screen": "벽의 그림자와 마주 선 이태영, 작은 명조 카드 '이유는 그렇게 전해진다'",
+    "narration": "여성이 판사가 되기에는 이르다는 말과, 야당 의원의 아내라는 점이 이유로 전해진다.",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "LEETAEYOUNG",
+        "OFFICIAL_SHADOW"
+      ],
+      "place": "COURT_DOOR",
+      "props": [
+        "DOOR"
+      ],
+      "prev": 7
+    },
+    "include": "Korean woman lawyer Lee Tae-young, neat hair bun, navy suit #26324D, cream blouse #EDE3D0, original face, medium close-up facing viewer, whispering shadows on corridor wall, no identifiable official",
+    "exclude": "modern smartphone, computer, LED sign, modern car, readable text, logo, watermark, photo, 3d, joseon gat, palace costume, judge wig, gavel, specific portrait likeness",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, Korean woman lawyer Lee Tae-young, neat hair bun, navy suit #26324D, cream blouse #EDE3D0, original face, medium close-up facing viewer, whispering shadows on corridor wall, no identifiable official, MCU shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 9,
+    "t": 31.0,
+    "beat": "turn",
+    "size": "MS",
+    "angle": "low",
+    "intent": "변호사 사무실 문을 여는 행동으로 방향 전환을 보여준다",
+    "axis": {
+      "line": "이태영 왼쪽에서 오른쪽으로 문을 엶, 빛 오른쪽",
+      "direction": "left-to-right",
+      "eyeline": "이태영 왼쪽에서 오른쪽으로 문을 엶, 빛 오른쪽"
+    },
+    "camera": "hold 1초 → 빠른 push-in 0.7초 → hold",
+    "motion": [
+      {
+        "layer": "door",
+        "move": "열림",
+        "speed": 0.6
+      },
+      {
+        "layer": "light",
+        "move": "빛 번짐",
+        "speed": 0.7
+      }
+    ],
+    "transition": "cut on action (손잡이를 돌리는 중)",
+    "on_screen": "사무실 문을 열고 빛 속으로 들어서는 이태영, 간판 글자는 없음",
+    "narration": "그녀는 대한민국 최초의 여성 변호사가 됐다.",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "LEETAEYOUNG"
+      ],
+      "place": "LAW_OFFICE",
+      "props": [
+        "DOOR",
+        "BRIEFCASE"
+      ],
+      "prev": 8
+    },
+    "include": "Korean woman lawyer Lee Tae-young, neat hair bun, navy suit #26324D, cream blouse #EDE3D0, original face, low angle opening law office door, warm light spilling out, blank signboard",
+    "exclude": "modern smartphone, computer, LED sign, modern car, readable text, logo, watermark, photo, 3d, joseon gat, palace costume, judge wig, gavel, specific portrait likeness",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, Korean woman lawyer Lee Tae-young, neat hair bun, navy suit #26324D, cream blouse #EDE3D0, original face, low angle opening law office door, warm light spilling out, blank signboard, MS shot, low angle, lower quarter simple empty"
+  },
+  {
+    "n": 10,
+    "t": 35.0,
+    "beat": "rising",
+    "size": "WS",
+    "angle": "eye",
+    "intent": "사무실 앞에 모인 여성들로 그녀를 찾아온 사연의 규모를 보여준다",
+    "axis": {
+      "line": "여성들 왼쪽에서 오른쪽 사무실 문으로, 이태영 오른쪽",
+      "direction": "left-to-right",
+      "eyeline": "여성들 왼쪽에서 오른쪽 사무실 문으로, 이태영 오른쪽"
+    },
+    "camera": "hold",
+    "motion": [
+      {
+        "layer": "women",
+        "move": "줄 움직임",
+        "speed": 0.5
+      },
+      {
+        "layer": "scarves",
+        "move": "바람에 흔들림",
+        "speed": 0.6
+      }
+    ],
+    "transition": "hard cut",
+    "on_screen": "1950년대 거리, 사무실 문 앞에 줄 선 여성들 전경",
+    "narration": "사무실 문을 두드린 것은 억울함을 안고 온 여성들이었다.",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "LEETAEYOUNG",
+        "WOMEN_CLIENTS"
+      ],
+      "place": "STREET_1950S",
+      "props": [
+        "DOOR"
+      ],
+      "prev": 9
+    },
+    "include": "1950s Seoul street wide shot, women in period hanbok and coats queuing at small office door",
+    "exclude": "modern smartphone, computer, LED sign, modern car, readable text, logo, watermark, photo, 3d, joseon gat, palace costume, judge wig, gavel, specific portrait likeness",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, 1950s Seoul street wide shot, women in period hanbok and coats queuing at small office door, WS shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 11,
+    "t": 39.0,
+    "beat": "rising",
+    "size": "CU",
+    "angle": "eye",
+    "intent": "상담받는 여성의 얼굴로 법을 몰라 잃는 권리의 무게를 보여준다",
+    "axis": {
+      "line": "상담 여성 왼쪽, 시선 오른쪽 이태영 방향",
+      "direction": "left-to-right",
+      "eyeline": "상담 여성 왼쪽, 시선 오른쪽 이태영 방향"
+    },
+    "camera": "hold",
+    "motion": [
+      {
+        "layer": "face",
+        "move": "눈물 참음",
+        "speed": 0.4
+      },
+      {
+        "layer": "hands",
+        "move": "손수건 쥠",
+        "speed": 0.5
+      }
+    ],
+    "transition": "hard cut",
+    "on_screen": "손수건을 쥐고 이야기하는 이름 없는 여성 클로즈업",
+    "narration": "법을 몰라 권리를 잃는 사람을 위해,",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "WOMEN_CLIENTS",
+        "LEETAEYOUNG"
+      ],
+      "place": "COUNSELING_ROOM",
+      "props": [
+        "HANDKERCHIEF"
+      ],
+      "prev": 10
+    },
+    "include": "1950s Korean woman client close-up holding handkerchief, looking right, counseling room",
+    "exclude": "modern smartphone, computer, LED sign, modern car, readable text, logo, watermark, photo, 3d, joseon gat, palace costume, judge wig, gavel, specific portrait likeness",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, 1950s Korean woman client close-up holding handkerchief, looking right, counseling room, CU shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 12,
+    "t": 42.0,
+    "beat": "rising",
+    "size": "MS",
+    "angle": "eye",
+    "intent": "상담소 문을 여는 행동으로 무료 법률구조의 시작을 보여준다",
+    "axis": {
+      "line": "이태영 왼쪽, 여성들 오른쪽에서 들어옴",
+      "direction": "left-to-right",
+      "eyeline": "이태영 왼쪽, 여성들 오른쪽에서 들어옴"
+    },
+    "camera": "hold 1초 → 빠른 truck 0.7초 → hold",
+    "motion": [
+      {
+        "layer": "door",
+        "move": "열림",
+        "speed": 0.6
+      },
+      {
+        "layer": "women",
+        "move": "들어옴",
+        "speed": 0.6
+      }
+    ],
+    "transition": "cut on action (문이 열리는 중)",
+    "on_screen": "여성법률상담소 문을 열어 여성들을 맞이하는 이태영, 작은 명조 카드 '1956년 · 여성법률상담소'",
+    "narration": "1956년 여성법률상담소를 열었다.",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "LEETAEYOUNG",
+        "WOMEN_CLIENTS"
+      ],
+      "place": "COUNSELING_ROOM",
+      "props": [
+        "DOOR",
+        "DESK"
+      ],
+      "prev": 11
+    },
+    "include": "Korean woman lawyer Lee Tae-young, neat hair bun, navy suit #26324D, cream blouse #EDE3D0, original face, welcoming women into 1956 legal counseling room, blank signboard, wooden desk",
+    "exclude": "modern smartphone, computer, LED sign, modern car, readable text, logo, watermark, photo, 3d, joseon gat, palace costume, judge wig, gavel, specific portrait likeness",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, Korean woman lawyer Lee Tae-young, neat hair bun, navy suit #26324D, cream blouse #EDE3D0, original face, welcoming women into 1956 legal counseling room, blank signboard, wooden desk, MS shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 13,
+    "t": 46.0,
+    "beat": "rising",
+    "size": "ECU",
+    "angle": "high",
+    "intent": "돈이 오가지 않는 책상 위 손으로 무료 상담을 사물로 보여준다",
+    "axis": {
+      "line": "손 중앙, 서류 아래, 시선 없음",
+      "direction": "neutral",
+      "eyeline": "손 중앙, 서류 아래, 시선 없음"
+    },
+    "camera": "hold",
+    "motion": [
+      {
+        "layer": "hand",
+        "move": "서류 건넴",
+        "speed": 0.5
+      },
+      {
+        "layer": "paper",
+        "move": "종이 흔들림",
+        "speed": 0.4
+      }
+    ],
+    "transition": "match cut (둥근 전화 다이얼로 이어짐)",
+    "on_screen": "하이 앵글로 본 책상, 서류를 건네는 손과 빈 동전 자리",
+    "narration": "상담은 무료였다.",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "LEETAEYOUNG",
+        "WOMEN_CLIENTS"
+      ],
+      "place": "COUNSELING_ROOM",
+      "props": [
+        "DOCUMENTS"
+      ],
+      "prev": 12
+    },
+    "include": "hands passing blank documents across wooden desk, high angle extreme close-up, no money shown",
+    "exclude": "modern smartphone, computer, LED sign, modern car, readable text, logo, watermark, photo, 3d, joseon gat, palace costume, judge wig, gavel, specific portrait likeness",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, hands passing blank documents across wooden desk, high angle extreme close-up, no money shown, ECU shot, high angle, lower quarter simple empty"
+  },
+  {
+    "n": 14,
+    "t": 49.0,
+    "beat": "rising",
+    "size": "MS",
+    "angle": "eye",
+    "intent": "편지와 전화를 받는 행동으로 상담이 닿는 범위를 보여준다",
+    "axis": {
+      "line": "이태영 왼쪽, 편지 더미 오른쪽, 시선 오른쪽",
+      "direction": "left-to-right",
+      "eyeline": "이태영 왼쪽, 편지 더미 오른쪽, 시선 오른쪽"
+    },
+    "camera": "hold",
+    "motion": [
+      {
+        "layer": "phone",
+        "move": "수화기 듦",
+        "speed": 0.6
+      },
+      {
+        "layer": "letters",
+        "move": "종이 넘김",
+        "speed": 0.6
+      }
+    ],
+    "transition": "J컷 (전화벨 소리 0.7초 먼저)",
+    "on_screen": "회전식 전화 수화기를 들고 편지를 읽는 이태영",
+    "narration": "편지와 전화로도 사연을 받았고,",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "LEETAEYOUNG"
+      ],
+      "place": "COUNSELING_ROOM",
+      "props": [
+        "ROTARY_PHONE",
+        "LETTERS"
+      ],
+      "prev": 13
+    },
+    "include": "Korean woman lawyer Lee Tae-young, neat hair bun, navy suit #26324D, cream blouse #EDE3D0, original face, holding rotary phone receiver, stack of letters on desk, 1950s office",
+    "exclude": "modern smartphone, computer, LED sign, modern car, readable text, logo, watermark, photo, 3d, joseon gat, palace costume, judge wig, gavel, specific portrait likeness",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, Korean woman lawyer Lee Tae-young, neat hair bun, navy suit #26324D, cream blouse #EDE3D0, original face, holding rotary phone receiver, stack of letters on desk, 1950s office, MS shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 15,
+    "t": 52.0,
+    "beat": "rising",
+    "size": "CU",
+    "angle": "eye",
+    "intent": "서류를 쓰는 손으로 대서와 변론까지 돕는 일을 보여준다",
+    "axis": {
+      "line": "손 중앙, 서류 아래, 시선 없음",
+      "direction": "neutral",
+      "eyeline": "손 중앙, 서류 아래, 시선 없음"
+    },
+    "camera": "hold",
+    "motion": [
+      {
+        "layer": "pen",
+        "move": "글씨 움직임",
+        "speed": 0.7
+      },
+      {
+        "layer": "paper",
+        "move": "페이지 넘김",
+        "speed": 0.5
+      }
+    ],
+    "transition": "hard cut",
+    "on_screen": "읽을 수 없는 줄만 있는 서류를 작성하는 손 클로즈업",
+    "narration": "필요한 서류와 변론까지 도왔다.",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "LEETAEYOUNG"
+      ],
+      "place": "COUNSELING_ROOM",
+      "props": [
+        "DOCUMENTS",
+        "PEN"
+      ],
+      "prev": 14
+    },
+    "include": "hand writing on blank-lined legal document, close-up, no readable text, fountain pen",
+    "exclude": "modern smartphone, computer, LED sign, modern car, readable text, logo, watermark, photo, 3d, joseon gat, palace costume, judge wig, gavel, specific portrait likeness",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, hand writing on blank-lined legal document, close-up, no readable text, fountain pen, CU shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 16,
+    "t": 55.0,
+    "beat": "rising",
+    "size": "WS",
+    "angle": "topdown",
+    "intent": "책상 위에 쌓이는 사연을 탑다운으로 보여줘 상담의 축적을 드러낸다",
+    "axis": {
+      "line": "책상 중앙, 편지 더미 왼쪽에서 오른쪽으로 쌓임",
+      "direction": "left-to-right",
+      "eyeline": "책상 중앙, 편지 더미 왼쪽에서 오른쪽으로 쌓임"
+    },
+    "camera": "hold 1초 → 빠른 pull-out 0.8초 → hold",
+    "motion": [
+      {
+        "layer": "letters",
+        "move": "쌓임",
+        "speed": 0.7
+      },
+      {
+        "layer": "lamp",
+        "move": "빛 번짐",
+        "speed": 0.5
+      }
+    ],
+    "transition": "hard cut",
+    "on_screen": "탑다운으로 본 상담 책상과 쌓이는 편지·서류 더미",
+    "narration": "한 사람의 상담이 끝나면, 또 다른 사연이 책상 위에 쌓였다.",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "LEETAEYOUNG"
+      ],
+      "place": "COUNSELING_ROOM",
+      "props": [
+        "LETTERS",
+        "DOCUMENTS",
+        "LAMP"
+      ],
+      "prev": 15
+    },
+    "include": "top-down counseling desk with growing stacks of letters and documents, warm lamp light",
+    "exclude": "modern smartphone, computer, LED sign, modern car, readable text, logo, watermark, photo, 3d, joseon gat, palace costume, judge wig, gavel, specific portrait likeness",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, top-down counseling desk with growing stacks of letters and documents, warm lamp light, WS shot, topdown angle, lower quarter simple empty"
+  },
+  {
+    "n": 17,
+    "t": 59.0,
+    "beat": "result",
+    "size": "MS",
+    "angle": "eye",
+    "intent": "상담소가 이어지는 모습을 세대를 잇는 문으로 보여준다",
+    "axis": {
+      "line": "젊은 상담원 왼쪽에서 오른쪽으로 들어옴, 이태영 오른쪽",
+      "direction": "left-to-right",
+      "eyeline": "젊은 상담원 왼쪽에서 오른쪽으로 들어옴, 이태영 오른쪽"
+    },
+    "camera": "hold",
+    "motion": [
+      {
+        "layer": "door",
+        "move": "열림",
+        "speed": 0.5
+      },
+      {
+        "layer": "people",
+        "move": "오감",
+        "speed": 0.5
+      }
+    ],
+    "transition": "hard cut",
+    "on_screen": "상담소 문으로 들어오는 젊은 상담원들과 맞이하는 이태영, 작은 명조 카드 '한국가정법률상담소'",
+    "narration": "상담소는 훗날 한국가정법률상담소가 됐다.",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "LEETAEYOUNG",
+        "COUNSELORS"
+      ],
+      "place": "COUNSELING_ROOM",
+      "props": [
+        "DOOR"
+      ],
+      "prev": 16
+    },
+    "include": "Korean woman lawyer Lee Tae-young, neat hair bun, navy suit #26324D, cream blouse #EDE3D0, original face, older, welcoming younger Korean counselors at counseling center door, blank signboard",
+    "exclude": "modern smartphone, computer, LED sign, modern car, readable text, logo, watermark, photo, 3d, joseon gat, palace costume, judge wig, gavel, specific portrait likeness",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, Korean woman lawyer Lee Tae-young, neat hair bun, navy suit #26324D, cream blouse #EDE3D0, original face, older, welcoming younger Korean counselors at counseling center door, blank signboard, MS shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 18,
+    "t": 63.0,
+    "beat": "result",
+    "size": "CU",
+    "angle": "eye",
+    "intent": "헌법의 평등과 집안 법의 간극을 호적 서류 앞 얼굴로 보여준다",
+    "axis": {
+      "line": "이태영 왼쪽, 서류 오른쪽, 시선 오른쪽 서류",
+      "direction": "left-to-right",
+      "eyeline": "이태영 왼쪽, 서류 오른쪽, 시선 오른쪽 서류"
+    },
+    "camera": "hold",
+    "motion": [
+      {
+        "layer": "face",
+        "move": "미간 굳힘",
+        "speed": 0.4
+      },
+      {
+        "layer": "paper",
+        "move": "손가락 짚음",
+        "speed": 0.5
+      }
+    ],
+    "transition": "hard cut",
+    "on_screen": "줄만 그어진 가족관계 서류를 짚어 보는 이태영 클로즈업, 글자는 읽을 수 없음",
+    "narration": "헌법은 평등을 말했지만, 집안의 법은 그렇지 않았다.",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "LEETAEYOUNG"
+      ],
+      "place": "COUNSELING_ROOM",
+      "props": [
+        "FAMILY_REGISTER"
+      ],
+      "prev": 17
+    },
+    "include": "Korean woman lawyer Lee Tae-young, neat hair bun, navy suit #26324D, cream blouse #EDE3D0, original face, close-up pointing at blank-lined family register document, serious expression",
+    "exclude": "modern smartphone, computer, LED sign, modern car, readable text, logo, watermark, photo, 3d, joseon gat, palace costume, judge wig, gavel, specific portrait likeness",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, Korean woman lawyer Lee Tae-young, neat hair bun, navy suit #26324D, cream blouse #EDE3D0, original face, close-up pointing at blank-lined family register document, serious expression, CU shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 19,
+    "t": 67.0,
+    "beat": "result",
+    "size": "MS",
+    "angle": "eye",
+    "intent": "가족법 개정을 요구하는 행동을 서류를 들고 일어서는 모습으로 보여준다",
+    "axis": {
+      "line": "이태영 왼쪽에서 오른쪽 청중 방향, 시선 오른쪽",
+      "direction": "left-to-right",
+      "eyeline": "이태영 왼쪽에서 오른쪽 청중 방향, 시선 오른쪽"
+    },
+    "camera": "hold 1초 → 빠른 push-in 0.6초 → hold",
+    "motion": [
+      {
+        "layer": "hand",
+        "move": "서류 듦",
+        "speed": 0.6
+      },
+      {
+        "layer": "audience",
+        "move": "고개 끄덕임",
+        "speed": 0.4
+      }
+    ],
+    "transition": "hard cut",
+    "on_screen": "여성 청중 앞에서 서류를 들고 설명하는 이태영",
+    "narration": "그녀는 딸과 아내를 뒤로 미루던 가족법의 차별을 고치려 했다.",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "LEETAEYOUNG",
+        "WOMEN_CLIENTS"
+      ],
+      "place": "LECTURE_ROOM",
+      "props": [
+        "DOCUMENTS"
+      ],
+      "prev": 18
+    },
+    "include": "Korean woman lawyer Lee Tae-young, neat hair bun, navy suit #26324D, cream blouse #EDE3D0, original face, holding documents, speaking to seated Korean women, 1960s lecture room",
+    "exclude": "modern smartphone, computer, LED sign, modern car, readable text, logo, watermark, photo, 3d, joseon gat, palace costume, judge wig, gavel, specific portrait likeness",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, Korean woman lawyer Lee Tae-young, neat hair bun, navy suit #26324D, cream blouse #EDE3D0, original face, holding documents, speaking to seated Korean women, 1960s lecture room, MS shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 20,
+    "t": 72.0,
+    "beat": "result",
+    "size": "WS",
+    "angle": "eye",
+    "intent": "그녀가 떠난 뒤에도 남은 닫힌 문으로 호주제의 지속을 여백으로 보여준다",
+    "axis": {
+      "line": "닫힌 문 오른쪽, 빈 의자 왼쪽 1/3, 인물 없음",
+      "direction": "left-to-right",
+      "eyeline": "닫힌 문 오른쪽, 빈 의자 왼쪽 1/3, 인물 없음"
+    },
+    "camera": "hold",
+    "motion": [
+      {
+        "layer": "dust",
+        "move": "빛 속 떠다님",
+        "speed": 0.4
+      },
+      {
+        "layer": "curtain",
+        "move": "흔들림",
+        "speed": 0.4
+      }
+    ],
+    "transition": "L컷 (강연장 웅성거림 꼬리가 고요로 이어짐)",
+    "on_screen": "비어 있는 상담 의자와 닫힌 문, 넓은 여백",
+    "narration": "호주제는 그녀가 세상을 떠난 뒤에도 남아 있었다.",
+    "tts": null,
+    "refs": {
+      "chars": [],
+      "place": "COUNSELING_ROOM",
+      "props": [
+        "DOOR",
+        "CHAIR"
+      ],
+      "prev": 19
+    },
+    "include": "empty counseling chair and closed door, quiet room wide shot, large negative space, dust in light",
+    "exclude": "modern smartphone, computer, LED sign, modern car, readable text, logo, watermark, photo, 3d, joseon gat, palace costume, judge wig, gavel, specific portrait likeness",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, empty counseling chair and closed door, quiet room wide shot, large negative space, dust in light, WS shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 21,
+    "t": 76.0,
+    "beat": "ending",
+    "size": "MS",
+    "angle": "low",
+    "intent": "2005년 문이 열리는 행동으로 폐지의 결과를 보여준다",
+    "axis": {
+      "line": "문 중앙, 빛 오른쪽에서 왼쪽으로 번짐, 여성들 왼쪽",
+      "direction": "left-to-right",
+      "eyeline": "문 중앙, 빛 오른쪽에서 왼쪽으로 번짐, 여성들 왼쪽"
+    },
+    "camera": "hold 1.5초 → 빠른 pull-out 0.8초 → hold",
+    "motion": [
+      {
+        "layer": "door",
+        "move": "열림",
+        "speed": 0.5
+      },
+      {
+        "layer": "light",
+        "move": "빛 번짐",
+        "speed": 0.8
+      }
+    ],
+    "transition": "hard cut",
+    "on_screen": "빛이 번지며 열리는 문과 들어서는 여성들, 작은 명조 카드 '2005년 · 호주제 폐지'",
+    "narration": "마침내 2005년, 호주제는 폐지됐다.",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "WOMEN_MODERN"
+      ],
+      "place": "MODERN_DOOR",
+      "props": [
+        "DOOR"
+      ],
+      "prev": 20
+    },
+    "include": "low angle door opening with warm light, Korean women entering, timeless clothing, no modern devices",
+    "exclude": "modern smartphone, computer, LED sign, modern car, readable text, logo, watermark, photo, 3d, joseon gat, palace costume, judge wig, gavel, specific portrait likeness",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, low angle door opening with warm light, Korean women entering, timeless clothing, no modern devices, MS shot, low angle, lower quarter simple empty"
+  },
+  {
+    "n": 22,
+    "t": 80.0,
+    "beat": "ending",
+    "size": "CU",
+    "angle": "eye",
+    "intent": "닫힌 문 앞에서 멈추지 않았다는 말을 이태영 얼굴로 받는다",
+    "axis": {
+      "line": "이태영 왼쪽, 시선 오른쪽 열린 문",
+      "direction": "left-to-right",
+      "eyeline": "이태영 왼쪽, 시선 오른쪽 열린 문"
+    },
+    "camera": "hold",
+    "motion": [
+      {
+        "layer": "face",
+        "move": "미소",
+        "speed": 0.3
+      },
+      {
+        "layer": "light",
+        "move": "얼굴에 빛 이동",
+        "speed": 0.5
+      }
+    ],
+    "transition": "hard cut",
+    "on_screen": "열린 문 빛을 바라보는 이태영 클로즈업 (슬로우 0.5배)",
+    "narration": "닫힌 문 앞에서 멈추지 않은 한 사람이,",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "LEETAEYOUNG"
+      ],
+      "place": "COUNSELING_ROOM",
+      "props": [
+        "DOOR"
+      ],
+      "prev": 21
+    },
+    "include": "Korean woman lawyer Lee Tae-young, neat hair bun, navy suit #26324D, cream blouse #EDE3D0, original face, close-up looking right toward open door light, gentle resolute smile, slow motion",
+    "exclude": "modern smartphone, computer, LED sign, modern car, readable text, logo, watermark, photo, 3d, joseon gat, palace costume, judge wig, gavel, specific portrait likeness",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, Korean woman lawyer Lee Tae-young, neat hair bun, navy suit #26324D, cream blouse #EDE3D0, original face, close-up looking right toward open door light, gentle resolute smile, slow motion, CU shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 23,
+    "t": 83.0,
+    "beat": "ending",
+    "size": "WS",
+    "angle": "eye",
+    "intent": "여성들이 문을 통과하는 전경으로 법으로 가는 길을 완성한다",
+    "axis": {
+      "line": "여성들 왼쪽에서 오른쪽 열린 문으로 이동",
+      "direction": "left-to-right",
+      "eyeline": "여성들 왼쪽에서 오른쪽 열린 문으로 이동"
+    },
+    "camera": "hold 1초 → 빠른 pull-out 0.9초 → hold",
+    "motion": [
+      {
+        "layer": "women",
+        "move": "걸음",
+        "speed": 0.6
+      },
+      {
+        "layer": "door",
+        "move": "활짝 열림",
+        "speed": 0.5
+      }
+    ],
+    "transition": "match cut (열린 문 모양 → 밝은 복도)",
+    "on_screen": "활짝 열린 문을 지나가는 여성들 전경",
+    "narration": "수많은 여성에게 법으로 가는 문을 열었다.",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "WOMEN_CLIENTS",
+        "WOMEN_MODERN"
+      ],
+      "place": "MODERN_DOOR",
+      "props": [
+        "DOOR"
+      ],
+      "prev": 22
+    },
+    "include": "wide shot Korean women walking left to right through wide open door into warm light",
+    "exclude": "modern smartphone, computer, LED sign, modern car, readable text, logo, watermark, photo, 3d, joseon gat, palace costume, judge wig, gavel, specific portrait likeness",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, wide shot Korean women walking left to right through wide open door into warm light, WS shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 24,
+    "t": 87.0,
+    "beat": "ending",
+    "size": "MS",
+    "angle": "eye",
+    "intent": "열린 문과 빈 책상으로 오늘까지 이어지는 상담을 닫는다",
+    "axis": {
+      "line": "책상 왼쪽, 열린 문 오른쪽, 인물 없음",
+      "direction": "left-to-right",
+      "eyeline": "책상 왼쪽, 열린 문 오른쪽, 인물 없음"
+    },
+    "camera": "hold",
+    "motion": [
+      {
+        "layer": "letters",
+        "move": "종이 한 장 흔들림",
+        "speed": 0.4
+      },
+      {
+        "layer": "light",
+        "move": "빛 유지",
+        "speed": 0.4
+      }
+    ],
+    "transition": "hard cut",
+    "on_screen": "열린 문과 편지가 놓인 상담 책상, 고요한 빛",
+    "narration": "(내레이션 없음, 음악 마무리)",
+    "tts": null,
+    "refs": {
+      "chars": [],
+      "place": "COUNSELING_ROOM",
+      "props": [
+        "DOOR",
+        "LETTERS",
+        "DESK"
+      ],
+      "prev": 23
+    },
+    "include": "open door and counseling desk with single letter, quiet warm light, no people",
+    "exclude": "modern smartphone, computer, LED sign, modern car, readable text, logo, watermark, photo, 3d, joseon gat, palace costume, judge wig, gavel, specific portrait likeness",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, open door and counseling desk with single letter, quiet warm light, no people, MS shot, eye angle, lower quarter simple empty"
+  }
+]
