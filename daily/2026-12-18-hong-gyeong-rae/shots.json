@@ -1,0 +1,1059 @@
+[
+  {
+    "n": 1,
+    "t": 0.0,
+    "beat": "hook",
+    "size": "ECU",
+    "angle": "eye",
+    "intent": "이틀 앞당긴 거병의 긴박함을 격문을 쥔 손 하나로 보여준다",
+    "axis": {
+      "line": "봉기군 왼쪽에서 오른쪽으로, 관군 오른쪽에서 왼쪽으로 압박",
+      "direction": "neutral",
+      "eyeline": "홍경래 왼쪽, 격문 중앙, 시선 아래 격문"
+    },
+    "camera": "hold 2초 → 빠른 push-in 0.7초 → hold",
+    "motion": [
+      {
+        "layer": "hand",
+        "move": "격문 움켜쥠",
+        "speed": 0.4
+      },
+      {
+        "layer": "flame",
+        "move": "횃불 흔들림",
+        "speed": 0.7
+      }
+    ],
+    "transition": "hard cut (썸네일 0.0~0.8초 뒤 글자 페이드아웃, 매치 컷)",
+    "on_screen": "횃불 아래 격문을 움켜쥔 손 익스트림 클로즈업, 글자는 읽을 수 없음",
+    "narration": "계획보다 이틀 먼저, 봉기는 시작됐다.",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "HONG"
+      ],
+      "place": "DABOKDONG",
+      "props": [
+        "PROCLAMATION",
+        "TORCH"
+      ],
+      "prev": null
+    },
+    "include": "hand gripping blank proclamation paper, torchlight, winter night, extreme close-up",
+    "exclude": "modern clothing, helmet, peaked cap, epaulettes, gat on soldiers, western castle, japanese castle, kimono, readable text, logo, watermark, photo, 3d, gore",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, hand gripping blank proclamation paper, torchlight, winter night, extreme close-up, ECU shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 2,
+    "t": 3.5,
+    "beat": "hook",
+    "size": "CU",
+    "angle": "eye",
+    "intent": "소문이 샌 위기를 굳은 얼굴로 보여준다",
+    "axis": {
+      "line": "봉기군 왼쪽에서 오른쪽으로, 관군 오른쪽에서 왼쪽으로 압박",
+      "direction": "left-to-right",
+      "eyeline": "홍경래 왼쪽, 시선 오른쪽 어둠 속 길"
+    },
+    "camera": "hold",
+    "motion": [
+      {
+        "layer": "face",
+        "move": "입술 굳힘",
+        "speed": 0.4
+      },
+      {
+        "layer": "snow",
+        "move": "눈발 스침",
+        "speed": 0.6
+      }
+    ],
+    "transition": "cut on action (손이 격문을 접는 중)",
+    "on_screen": "눈발 속 오른쪽을 노려보는 홍경래 클로즈업",
+    "narration": "소문이 새어 나갔기 때문이다.",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "HONG"
+      ],
+      "place": "DABOKDONG",
+      "props": [
+        "PROCLAMATION"
+      ],
+      "prev": 1
+    },
+    "include": "Joseon man Hong Gyeong-rae, topknot, dark indigo durumagi #2E3A5C, ochre vest, original face, close-up looking right, snow",
+    "exclude": "modern clothing, helmet, peaked cap, epaulettes, gat on soldiers, western castle, japanese castle, kimono, readable text, logo, watermark, photo, 3d, gore",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, Joseon man Hong Gyeong-rae, topknot, dark indigo durumagi #2E3A5C, ochre vest, original face, close-up looking right, snow, CU shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 3,
+    "t": 6.5,
+    "beat": "who-where",
+    "size": "WS",
+    "angle": "eye",
+    "intent": "음력 12월 18일 밤 다복동 집결로 시대와 장소를 보여준다",
+    "axis": {
+      "line": "봉기군 왼쪽에서 오른쪽으로, 관군 오른쪽에서 왼쪽으로 압박",
+      "direction": "left-to-right",
+      "eyeline": "사람들 왼쪽에서 오른쪽 공터로 모임, 홍경래 오른쪽"
+    },
+    "camera": "hold",
+    "motion": [
+      {
+        "layer": "people",
+        "move": "모여듦",
+        "speed": 0.6
+      },
+      {
+        "layer": "torch",
+        "move": "불꽃 흔들림",
+        "speed": 0.7
+      }
+    ],
+    "transition": "J컷 (바람과 발소리 0.7초 먼저)",
+    "on_screen": "겨울밤 다복동 골짜기 전경, 작은 명조 카드 '1811년 음력 12월 18일 · 가산 다복동'",
+    "narration": "1811년 음력 12월 18일 밤, 평안도 가산 다복동에 모인 사람들은",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "HONG",
+        "REBELS"
+      ],
+      "place": "DABOKDONG",
+      "props": [
+        "TORCH"
+      ],
+      "prev": 2
+    },
+    "include": "winter valley at night in Pyeongan-do, Joseon commoners gathering around torches, wide shot",
+    "exclude": "modern clothing, helmet, peaked cap, epaulettes, gat on soldiers, western castle, japanese castle, kimono, readable text, logo, watermark, photo, 3d, gore",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, winter valley at night in Pyeongan-do, Joseon commoners gathering around torches, wide shot, WS shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 4,
+    "t": 11.0,
+    "beat": "who-where",
+    "size": "MS",
+    "angle": "low",
+    "intent": "격문을 읽고 일어서는 행동을 로우 앵글로 결의로 보여준다",
+    "axis": {
+      "line": "봉기군 왼쪽에서 오른쪽으로, 관군 오른쪽에서 왼쪽으로 압박",
+      "direction": "left-to-right",
+      "eyeline": "홍경래 왼쪽, 사람들 오른쪽에서 그를 봄, 시선 홍경래로"
+    },
+    "camera": "hold 1초 → 빠른 push-in 0.6초 → hold",
+    "motion": [
+      {
+        "layer": "arm",
+        "move": "격문 들어올림",
+        "speed": 0.6
+      },
+      {
+        "layer": "crowd",
+        "move": "일어섬",
+        "speed": 0.6
+      }
+    ],
+    "transition": "hard cut",
+    "on_screen": "격문을 들고 일어선 홍경래와 따라 일어서는 사람들",
+    "narration": "격문을 읽고 일어섰다.",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "HONG",
+        "REBELS"
+      ],
+      "place": "DABOKDONG",
+      "props": [
+        "PROCLAMATION",
+        "TORCH"
+      ],
+      "prev": 3
+    },
+    "include": "Joseon man Hong Gyeong-rae, topknot, dark indigo durumagi #2E3A5C, ochre vest, original face, low angle raising blank proclamation, crowd rising",
+    "exclude": "modern clothing, helmet, peaked cap, epaulettes, gat on soldiers, western castle, japanese castle, kimono, readable text, logo, watermark, photo, 3d, gore",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, Joseon man Hong Gyeong-rae, topknot, dark indigo durumagi #2E3A5C, ochre vest, original face, low angle raising blank proclamation, crowd rising, MS shot, low angle, lower quarter simple empty"
+  },
+  {
+    "n": 5,
+    "t": 14.5,
+    "beat": "who-where",
+    "size": "CU",
+    "angle": "eye",
+    "intent": "시점 인물 홍경래의 얼굴을 각인한다",
+    "axis": {
+      "line": "봉기군 왼쪽에서 오른쪽으로, 관군 오른쪽에서 왼쪽으로 압박",
+      "direction": "left-to-right",
+      "eyeline": "홍경래 중앙 왼쪽, 시선 오른쪽 사람들"
+    },
+    "camera": "hold",
+    "motion": [
+      {
+        "layer": "face",
+        "move": "숨 고름",
+        "speed": 0.4
+      },
+      {
+        "layer": "breath",
+        "move": "입김",
+        "speed": 0.5
+      }
+    ],
+    "transition": "hard cut",
+    "on_screen": "횃불빛에 드러난 홍경래 얼굴 클로즈업",
+    "narration": "앞장선 이는 홍경래였다.",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "HONG"
+      ],
+      "place": "DABOKDONG",
+      "props": [
+        "TORCH"
+      ],
+      "prev": 4
+    },
+    "include": "Joseon man Hong Gyeong-rae, topknot, dark indigo durumagi #2E3A5C, ochre vest, original face, close-up torchlight, winter breath",
+    "exclude": "modern clothing, helmet, peaked cap, epaulettes, gat on soldiers, western castle, japanese castle, kimono, readable text, logo, watermark, photo, 3d, gore",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, Joseon man Hong Gyeong-rae, topknot, dark indigo durumagi #2E3A5C, ochre vest, original face, close-up torchlight, winter breath, CU shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 6,
+    "t": 17.5,
+    "beat": "background",
+    "size": "MS",
+    "angle": "eye",
+    "intent": "동지들과 함께한 거병임을 보여준다",
+    "axis": {
+      "line": "봉기군 왼쪽에서 오른쪽으로, 관군 오른쪽에서 왼쪽으로 압박",
+      "direction": "left-to-right",
+      "eyeline": "우군칙·김창시 왼쪽, 홍경래 오른쪽, 서로 마주 봄"
+    },
+    "camera": "hold",
+    "motion": [
+      {
+        "layer": "heads",
+        "move": "끄덕임",
+        "speed": 0.5
+      },
+      {
+        "layer": "torch",
+        "move": "불꽃",
+        "speed": 0.6
+      }
+    ],
+    "transition": "hard cut",
+    "on_screen": "홍경래 곁에 선 우군칙과 김창시",
+    "narration": "곁에는 우군칙과 김창시 같은 동지들이 있었다.",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "HONG",
+        "WOO",
+        "KIMCHANGSI"
+      ],
+      "place": "DABOKDONG",
+      "props": [
+        "TORCH"
+      ],
+      "prev": 5
+    },
+    "include": "three Joseon men in winter durumagi standing together at night, torches, original faces",
+    "exclude": "modern clothing, helmet, peaked cap, epaulettes, gat on soldiers, western castle, japanese castle, kimono, readable text, logo, watermark, photo, 3d, gore",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, three Joseon men in winter durumagi standing together at night, torches, original faces, MS shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 7,
+    "t": 21.0,
+    "beat": "background",
+    "size": "WS",
+    "angle": "eye",
+    "intent": "평안도 차별의 구조를 먼 한양과 가까운 마을의 거리로 보여준다",
+    "axis": {
+      "line": "봉기군 왼쪽에서 오른쪽으로, 관군 오른쪽에서 왼쪽으로 압박",
+      "direction": "left-to-right",
+      "eyeline": "마을 왼쪽, 먼 성곽 오른쪽, 시선 오른쪽"
+    },
+    "camera": "hold",
+    "motion": [
+      {
+        "layer": "snow",
+        "move": "눈 내림",
+        "speed": 0.6
+      },
+      {
+        "layer": "smoke",
+        "move": "굴뚝 연기",
+        "speed": 0.5
+      }
+    ],
+    "transition": "hard cut",
+    "on_screen": "눈 덮인 평안도 마을과 멀리 보이는 관아, 넓은 여백",
+    "narration": "평안도 사람은 재주가 있어도 높은 자리에 오르기 어렵다는 차별,",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "REBELS"
+      ],
+      "place": "PYEONGAN_VILLAGE",
+      "props": [],
+      "prev": 6
+    },
+    "include": "snowy Joseon village in Pyeongan-do, distant government office, wide negative space",
+    "exclude": "modern clothing, helmet, peaked cap, epaulettes, gat on soldiers, western castle, japanese castle, kimono, readable text, logo, watermark, photo, 3d, gore",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, snowy Joseon village in Pyeongan-do, distant government office, wide negative space, WS shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 8,
+    "t": 25.5,
+    "beat": "background",
+    "size": "MS",
+    "angle": "eye",
+    "intent": "세도가 횡포와 흉년을 빈 곡식 자루로 보여준다",
+    "axis": {
+      "line": "봉기군 왼쪽에서 오른쪽으로, 관군 오른쪽에서 왼쪽으로 압박",
+      "direction": "neutral",
+      "eyeline": "농민 왼쪽, 빈 자루 중앙, 시선 아래"
+    },
+    "camera": "hold 1초 → 빠른 push-in 0.6초 → hold",
+    "motion": [
+      {
+        "layer": "hand",
+        "move": "빈 자루 뒤집음",
+        "speed": 0.6
+      },
+      {
+        "layer": "dust",
+        "move": "먼지",
+        "speed": 0.5
+      }
+    ],
+    "transition": "hard cut",
+    "on_screen": "빈 곡식 자루를 뒤집는 농민, 작은 명조 카드 '흉년과 수탈'",
+    "narration": "세도가의 횡포와 흉년이 겹쳐 있었다.",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "REBELS"
+      ],
+      "place": "PYEONGAN_VILLAGE",
+      "props": [
+        "GRAIN_SACK"
+      ],
+      "prev": 7
+    },
+    "include": "Joseon farmer turning empty grain sack upside down, winter village, no readable text",
+    "exclude": "modern clothing, helmet, peaked cap, epaulettes, gat on soldiers, western castle, japanese castle, kimono, readable text, logo, watermark, photo, 3d, gore",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, Joseon farmer turning empty grain sack upside down, winter village, no readable text, MS shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 9,
+    "t": 29.0,
+    "beat": "inciting",
+    "size": "MCU",
+    "angle": "eye",
+    "intent": "오랜 준비를 광산 골짜기의 비밀 훈련으로 보여준다",
+    "axis": {
+      "line": "봉기군 왼쪽에서 오른쪽으로, 관군 오른쪽에서 왼쪽으로 압박",
+      "direction": "left-to-right",
+      "eyeline": "사람들 왼쪽에서 오른쪽으로 움직임, 홍경래 오른쪽에서 봄"
+    },
+    "camera": "hold",
+    "motion": [
+      {
+        "layer": "people",
+        "move": "조용히 움직임",
+        "speed": 0.6
+      },
+      {
+        "layer": "lamp",
+        "move": "등불 흔들림",
+        "speed": 0.5
+      }
+    ],
+    "transition": "J컷 (곡괭이 소리 0.5초 먼저)",
+    "on_screen": "광산 골짜기에서 등불 아래 모인 사람들, 작은 명조 카드 '준비 기간은 전해진다'",
+    "narration": "그들은 10여 년 동안 광산과 골짜기에서 몰래 준비했다고 전해진다.",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "HONG",
+        "REBELS"
+      ],
+      "place": "MINE_VALLEY",
+      "props": [
+        "LAMP",
+        "PICKAXE"
+      ],
+      "prev": 8
+    },
+    "include": "Joseon miners and commoners in dark valley with oil lamps, pickaxes, secret gathering",
+    "exclude": "modern clothing, helmet, peaked cap, epaulettes, gat on soldiers, western castle, japanese castle, kimono, readable text, logo, watermark, photo, 3d, gore",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, Joseon miners and commoners in dark valley with oil lamps, pickaxes, secret gathering, MCU shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 10,
+    "t": 34.0,
+    "beat": "rising",
+    "size": "WS",
+    "angle": "eye",
+    "intent": "열흘도 안 된 진격을 눈길 행군 전경으로 보여준다",
+    "axis": {
+      "line": "봉기군 왼쪽에서 오른쪽으로, 관군 오른쪽에서 왼쪽으로 압박",
+      "direction": "left-to-right",
+      "eyeline": "봉기군 왼쪽에서 오른쪽으로 행군, 깃발 앞"
+    },
+    "camera": "hold 1초 → 빠른 truck 0.8초 → hold",
+    "motion": [
+      {
+        "layer": "march",
+        "move": "행군",
+        "speed": 0.8
+      },
+      {
+        "layer": "flag",
+        "move": "깃발 물결",
+        "speed": 0.7
+      }
+    ],
+    "transition": "hard cut",
+    "on_screen": "눈길을 오른쪽으로 행군하는 봉기군 전경, 깃발 글자는 없음",
+    "narration": "거병한 지 열흘도 안 돼 청천강 이북 여러 고을이 넘어갔다.",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "REBELS"
+      ],
+      "place": "SNOW_ROAD",
+      "props": [
+        "FLAG",
+        "SPEAR"
+      ],
+      "prev": 9
+    },
+    "include": "Joseon rebel column marching right on snow road, plain flag, spears, wide shot",
+    "exclude": "modern clothing, helmet, peaked cap, epaulettes, gat on soldiers, western castle, japanese castle, kimono, readable text, logo, watermark, photo, 3d, gore",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, Joseon rebel column marching right on snow road, plain flag, spears, wide shot, WS shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 11,
+    "t": 38.5,
+    "beat": "rising",
+    "size": "MS",
+    "angle": "eye",
+    "intent": "정주성 입성을 성문 통과 행동으로 보여준다",
+    "axis": {
+      "line": "봉기군 왼쪽에서 오른쪽으로, 관군 오른쪽에서 왼쪽으로 압박",
+      "direction": "left-to-right",
+      "eyeline": "봉기군 왼쪽에서 오른쪽 성문으로, 성벽 오른쪽"
+    },
+    "camera": "hold",
+    "motion": [
+      {
+        "layer": "gate",
+        "move": "성문 열림",
+        "speed": 0.6
+      },
+      {
+        "layer": "march",
+        "move": "들어감",
+        "speed": 0.7
+      }
+    ],
+    "transition": "cut on action (성문이 열리는 중)",
+    "on_screen": "열리는 정주성 문으로 들어가는 봉기군",
+    "narration": "정주성도 그중 하나였다.",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "REBELS"
+      ],
+      "place": "JEONGJU_WALL",
+      "props": [
+        "FLAG"
+      ],
+      "prev": 10
+    },
+    "include": "Joseon fortress gate opening, rebel column entering, stone wall, winter",
+    "exclude": "modern clothing, helmet, peaked cap, epaulettes, gat on soldiers, western castle, japanese castle, kimono, readable text, logo, watermark, photo, 3d, gore",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, Joseon fortress gate opening, rebel column entering, stone wall, winter, MS shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 12,
+    "t": 41.5,
+    "beat": "rising",
+    "size": "CU",
+    "angle": "eye",
+    "intent": "안주행의 긴장을 홍경래 얼굴로 보여준다",
+    "axis": {
+      "line": "봉기군 왼쪽에서 오른쪽으로, 관군 오른쪽에서 왼쪽으로 압박",
+      "direction": "left-to-right",
+      "eyeline": "홍경래 왼쪽, 시선 오른쪽 안주 방향"
+    },
+    "camera": "hold",
+    "motion": [
+      {
+        "layer": "face",
+        "move": "눈빛 굳힘",
+        "speed": 0.4
+      },
+      {
+        "layer": "wind",
+        "move": "옷자락",
+        "speed": 0.6
+      }
+    ],
+    "transition": "hard cut",
+    "on_screen": "바람 속 오른쪽을 보는 홍경래 클로즈업",
+    "narration": "그러나 안주로 향하던 길,",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "HONG"
+      ],
+      "place": "SNOW_ROAD",
+      "props": [
+        "FLAG"
+      ],
+      "prev": 11
+    },
+    "include": "Joseon man Hong Gyeong-rae, topknot, dark indigo durumagi #2E3A5C, ochre vest, original face, close-up looking right, wind",
+    "exclude": "modern clothing, helmet, peaked cap, epaulettes, gat on soldiers, western castle, japanese castle, kimono, readable text, logo, watermark, photo, 3d, gore",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, Joseon man Hong Gyeong-rae, topknot, dark indigo durumagi #2E3A5C, ochre vest, original face, close-up looking right, wind, CU shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 13,
+    "t": 44.5,
+    "beat": "rising",
+    "size": "WS",
+    "angle": "low",
+    "intent": "송림 패배를 밀려오는 관군 로우 앵글로 위협으로 보여준다",
+    "axis": {
+      "line": "봉기군 왼쪽에서 오른쪽으로, 관군 오른쪽에서 왼쪽으로 압박",
+      "direction": "left-to-right",
+      "eyeline": "봉기군 왼쪽, 관군 오른쪽에서 왼쪽으로 압박, 축 유지"
+    },
+    "camera": "hold 1초 → 빠른 push-in 0.7초 → hold",
+    "motion": [
+      {
+        "layer": "army",
+        "move": "전진",
+        "speed": 0.8
+      },
+      {
+        "layer": "snow",
+        "move": "눈보라",
+        "speed": 0.7
+      }
+    ],
+    "transition": "hard cut",
+    "on_screen": "송림에서 관군에 밀리는 봉기군 전경, 유혈 묘사 없음",
+    "narration": "송림에서 관군에 패했다.",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "REBELS",
+        "GOVT"
+      ],
+      "place": "SONGLIM",
+      "props": [
+        "SPEAR",
+        "FLAG"
+      ],
+      "prev": 12
+    },
+    "include": "low angle Joseon government troops advancing from right in pine forest snow, rebels retreating left, no gore",
+    "exclude": "modern clothing, helmet, peaked cap, epaulettes, gat on soldiers, western castle, japanese castle, kimono, readable text, logo, watermark, photo, 3d, gore",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, low angle Joseon government troops advancing from right in pine forest snow, rebels retreating left, no gore, WS shot, low angle, lower quarter simple empty"
+  },
+  {
+    "n": 14,
+    "t": 48.0,
+    "beat": "rising",
+    "size": "MS",
+    "angle": "eye",
+    "intent": "정주성 농성 시작을 성문 닫힘으로 보여준다",
+    "axis": {
+      "line": "봉기군 왼쪽에서 오른쪽으로, 관군 오른쪽에서 왼쪽으로 압박",
+      "direction": "left-to-right",
+      "eyeline": "봉기군 오른쪽 성 안으로, 문 중앙에서 닫힘"
+    },
+    "camera": "hold",
+    "motion": [
+      {
+        "layer": "gate",
+        "move": "성문 닫힘",
+        "speed": 0.6
+      },
+      {
+        "layer": "people",
+        "move": "성벽 오름",
+        "speed": 0.6
+      }
+    ],
+    "transition": "cut on action (문이 닫히는 중)",
+    "on_screen": "정주성으로 들어가 성문을 닫는 사람들",
+    "narration": "남은 사람들은 정주성으로 들어가 혹독한 겨울을 버텼다.",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "HONG",
+        "REBELS"
+      ],
+      "place": "JEONGJU_WALL",
+      "props": [
+        "GATE"
+      ],
+      "prev": 13
+    },
+    "include": "Joseon people entering fortress and closing wooden gate, snow, stone wall",
+    "exclude": "modern clothing, helmet, peaked cap, epaulettes, gat on soldiers, western castle, japanese castle, kimono, readable text, logo, watermark, photo, 3d, gore",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, Joseon people entering fortress and closing wooden gate, snow, stone wall, MS shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 15,
+    "t": 52.5,
+    "beat": "rising",
+    "size": "ECU",
+    "angle": "high",
+    "intent": "굶주림을 빈 밥그릇 하이 앵글로 무력감으로 보여준다",
+    "axis": {
+      "line": "봉기군 왼쪽에서 오른쪽으로, 관군 오른쪽에서 왼쪽으로 압박",
+      "direction": "neutral",
+      "eyeline": "빈 그릇 중앙, 손 왼쪽, 시선 없음"
+    },
+    "camera": "hold",
+    "motion": [
+      {
+        "layer": "hand",
+        "move": "그릇 내려놓음",
+        "speed": 0.4
+      },
+      {
+        "layer": "steam",
+        "move": "김 없음, 먼지",
+        "speed": 0.4
+      }
+    ],
+    "transition": "match cut (둥근 그릇 → 둥근 성문 고리)",
+    "on_screen": "하이 앵글로 본 빈 밥그릇 익스트림 클로즈업",
+    "narration": "굶주림 속에서도 성문은 쉽게 열리지 않았다.",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "REBELS"
+      ],
+      "place": "JEONGJU_INSIDE",
+      "props": [
+        "BOWL"
+      ],
+      "prev": 14
+    },
+    "include": "empty wooden bowl on floor, high angle extreme close-up, winter light",
+    "exclude": "modern clothing, helmet, peaked cap, epaulettes, gat on soldiers, western castle, japanese castle, kimono, readable text, logo, watermark, photo, 3d, gore",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, empty wooden bowl on floor, high angle extreme close-up, winter light, ECU shot, high angle, lower quarter simple empty"
+  },
+  {
+    "n": 16,
+    "t": 56.0,
+    "beat": "rising",
+    "size": "CU",
+    "angle": "eye",
+    "intent": "성벽 위 홍경래 얼굴로 버티는 결의를 보여준다",
+    "axis": {
+      "line": "봉기군 왼쪽에서 오른쪽으로, 관군 오른쪽에서 왼쪽으로 압박",
+      "direction": "left-to-right",
+      "eyeline": "홍경래 왼쪽, 시선 오른쪽 성 밖 관군"
+    },
+    "camera": "hold 1.5초 → 빠른 push-in 0.6초 → hold",
+    "motion": [
+      {
+        "layer": "face",
+        "move": "턱 굳힘",
+        "speed": 0.4
+      },
+      {
+        "layer": "snow",
+        "move": "눈발",
+        "speed": 0.6
+      }
+    ],
+    "transition": "hard cut",
+    "on_screen": "성벽 위에서 성 밖을 보는 홍경래 클로즈업",
+    "narration": "(앞 문장 이어짐)",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "HONG"
+      ],
+      "place": "JEONGJU_WALL",
+      "props": [],
+      "prev": 15
+    },
+    "include": "Joseon man Hong Gyeong-rae, topknot, dark indigo durumagi #2E3A5C, ochre vest, original face, close-up on fortress wall looking right, snow",
+    "exclude": "modern clothing, helmet, peaked cap, epaulettes, gat on soldiers, western castle, japanese castle, kimono, readable text, logo, watermark, photo, 3d, gore",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, Joseon man Hong Gyeong-rae, topknot, dark indigo durumagi #2E3A5C, ochre vest, original face, close-up on fortress wall looking right, snow, CU shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 17,
+    "t": 59.0,
+    "beat": "turn",
+    "size": "MS",
+    "angle": "eye",
+    "intent": "땅굴 파는 관군의 비밀 작업을 행동으로 보여준다",
+    "axis": {
+      "line": "봉기군 왼쪽에서 오른쪽으로, 관군 오른쪽에서 왼쪽으로 압박",
+      "direction": "left-to-right",
+      "eyeline": "관군 오른쪽에서 왼쪽 성벽 아래로 파고듦"
+    },
+    "camera": "hold",
+    "motion": [
+      {
+        "layer": "shovel",
+        "move": "흙 파냄",
+        "speed": 0.8
+      },
+      {
+        "layer": "lamp",
+        "move": "등불 흔들림",
+        "speed": 0.5
+      }
+    ],
+    "transition": "J컷 (삽질 소리 0.7초 먼저)",
+    "on_screen": "성벽 아래 땅굴을 파는 관군, 화약 자루 글자 없음",
+    "narration": "관군은 땅굴을 파 성 아래에 화약을 묻었다.",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "GOVT"
+      ],
+      "place": "TUNNEL",
+      "props": [
+        "SHOVEL",
+        "GUNPOWDER_SACK",
+        "LAMP"
+      ],
+      "prev": 16
+    },
+    "include": "Joseon government soldiers digging tunnel under fortress wall, plain gunpowder sacks, oil lamp",
+    "exclude": "modern clothing, helmet, peaked cap, epaulettes, gat on soldiers, western castle, japanese castle, kimono, readable text, logo, watermark, photo, 3d, gore",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, Joseon government soldiers digging tunnel under fortress wall, plain gunpowder sacks, oil lamp, MS shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 18,
+    "t": 63.5,
+    "beat": "turn",
+    "size": "WS",
+    "angle": "topdown",
+    "intent": "포위와 땅굴의 규모를 탑다운으로 보여준다",
+    "axis": {
+      "line": "봉기군 왼쪽에서 오른쪽으로, 관군 오른쪽에서 왼쪽으로 압박",
+      "direction": "left-to-right",
+      "eyeline": "성 중앙, 관군 오른쪽, 땅굴 선 오른쪽에서 성으로"
+    },
+    "camera": "hold 1초 → 빠른 pull-out 0.8초 → hold",
+    "motion": [
+      {
+        "layer": "smoke",
+        "move": "연기",
+        "speed": 0.5
+      },
+      {
+        "layer": "flags",
+        "move": "깃발 흔들림",
+        "speed": 0.6
+      }
+    ],
+    "transition": "hard cut",
+    "on_screen": "탑다운으로 본 정주성과 포위한 관군, 지도·인포그래픽 아님",
+    "narration": "(앞 문장 이어짐)",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "GOVT",
+        "REBELS"
+      ],
+      "place": "JEONGJU_WALL",
+      "props": [
+        "FLAG"
+      ],
+      "prev": 17
+    },
+    "include": "top-down Joseon fortress surrounded by troops in snow, stone walls, no map graphics",
+    "exclude": "modern clothing, helmet, peaked cap, epaulettes, gat on soldiers, western castle, japanese castle, kimono, readable text, logo, watermark, photo, 3d, gore",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, top-down Joseon fortress surrounded by troops in snow, stone walls, no map graphics, WS shot, topdown angle, lower quarter simple empty"
+  },
+  {
+    "n": 19,
+    "t": 67.0,
+    "beat": "result",
+    "size": "MS",
+    "angle": "low",
+    "intent": "성벽 붕괴를 로우 앵글 먼지와 돌무더기로 보여주되 유혈은 피한다",
+    "axis": {
+      "line": "봉기군 왼쪽에서 오른쪽으로, 관군 오른쪽에서 왼쪽으로 압박",
+      "direction": "left-to-right",
+      "eyeline": "성벽 중앙, 먼지 오른쪽에서 왼쪽으로 번짐"
+    },
+    "camera": "hold 1초 → 빠른 pull-out 0.8초 → hold",
+    "motion": [
+      {
+        "layer": "dust",
+        "move": "먼지 번짐",
+        "speed": 0.9
+      },
+      {
+        "layer": "stones",
+        "move": "돌 떨어짐",
+        "speed": 0.8
+      }
+    ],
+    "transition": "hard cut",
+    "on_screen": "먼지를 일으키며 무너지는 정주성 성벽, 작은 명조 카드 '1812년 음력 4월 19일'",
+    "narration": "이듬해 음력 4월 19일, 성벽이 무너졌고",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "REBELS",
+        "GOVT"
+      ],
+      "place": "JEONGJU_WALL",
+      "props": [],
+      "prev": 18
+    },
+    "include": "low angle Joseon fortress wall collapsing in dust, falling stones, no gore, no bodies",
+    "exclude": "modern clothing, helmet, peaked cap, epaulettes, gat on soldiers, western castle, japanese castle, kimono, readable text, logo, watermark, photo, 3d, gore",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, low angle Joseon fortress wall collapsing in dust, falling stones, no gore, no bodies, MS shot, low angle, lower quarter simple empty"
+  },
+  {
+    "n": 20,
+    "t": 71.5,
+    "beat": "result",
+    "size": "CU",
+    "angle": "eye",
+    "intent": "홍경래의 죽음을 쓰러진 깃발과 얼굴 여백으로 존중해 전한다",
+    "axis": {
+      "line": "봉기군 왼쪽에서 오른쪽으로, 관군 오른쪽에서 왼쪽으로 압박",
+      "direction": "neutral",
+      "eyeline": "깃발 왼쪽 바닥, 홍경래는 화면 밖, 시선 없음"
+    },
+    "camera": "hold",
+    "motion": [
+      {
+        "layer": "flag",
+        "move": "천천히 가라앉음",
+        "speed": 0.4
+      },
+      {
+        "layer": "snow",
+        "move": "눈 쌓임",
+        "speed": 0.5
+      }
+    ],
+    "transition": "L컷 (붕괴 소리 꼬리가 고요로 이어짐)",
+    "on_screen": "눈 위에 쓰러진 plain 깃발 클로즈업, 시신 묘사 없음",
+    "narration": "홍경래는 총에 맞아 숨졌다.",
+    "tts": null,
+    "refs": {
+      "chars": [],
+      "place": "JEONGJU_INSIDE",
+      "props": [
+        "FLAG"
+      ],
+      "prev": 19
+    },
+    "include": "fallen plain flag on snow close-up, quiet winter light, no bodies, no gore",
+    "exclude": "modern clothing, helmet, peaked cap, epaulettes, gat on soldiers, western castle, japanese castle, kimono, readable text, logo, watermark, photo, 3d, gore",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, fallen plain flag on snow close-up, quiet winter light, no bodies, no gore, CU shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 21,
+    "t": 75.0,
+    "beat": "result",
+    "size": "WS",
+    "angle": "eye",
+    "intent": "봉기 종료를 고요한 성 전경과 넓은 여백으로 보여준다",
+    "axis": {
+      "line": "봉기군 왼쪽에서 오른쪽으로, 관군 오른쪽에서 왼쪽으로 압박",
+      "direction": "left-to-right",
+      "eyeline": "성 오른쪽 작게, 빈 눈밭 왼쪽 넓게"
+    },
+    "camera": "hold 1초 → 빠른 pull-out 0.8초 → hold",
+    "motion": [
+      {
+        "layer": "smoke",
+        "move": "연기 가라앉음",
+        "speed": 0.4
+      },
+      {
+        "layer": "snow",
+        "move": "눈 내림",
+        "speed": 0.5
+      }
+    ],
+    "transition": "hard cut",
+    "on_screen": "고요해진 정주성 전경, 넓은 여백",
+    "narration": "봉기는 5개월 만에 끝났다.",
+    "tts": null,
+    "refs": {
+      "chars": [],
+      "place": "JEONGJU_WALL",
+      "props": [],
+      "prev": 20
+    },
+    "include": "quiet Joseon fortress in snow wide shot, large negative space, thin smoke",
+    "exclude": "modern clothing, helmet, peaked cap, epaulettes, gat on soldiers, western castle, japanese castle, kimono, readable text, logo, watermark, photo, 3d, gore",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, quiet Joseon fortress in snow wide shot, large negative space, thin smoke, WS shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 22,
+    "t": 78.5,
+    "beat": "ending",
+    "size": "MS",
+    "angle": "eye",
+    "intent": "분노가 남았음을 격문을 다시 펼치는 이름 없는 손으로 보여준다",
+    "axis": {
+      "line": "봉기군 왼쪽에서 오른쪽으로, 관군 오른쪽에서 왼쪽으로 압박",
+      "direction": "neutral",
+      "eyeline": "손 왼쪽, 격문 중앙, 시선 아래"
+    },
+    "camera": "hold",
+    "motion": [
+      {
+        "layer": "hand",
+        "move": "격문 펼침",
+        "speed": 0.5
+      },
+      {
+        "layer": "lamp",
+        "move": "빛 흔들림",
+        "speed": 0.5
+      }
+    ],
+    "transition": "hard cut",
+    "on_screen": "등불 아래 격문을 펼치는 이름 없는 손, 글자는 읽을 수 없음",
+    "narration": "그러나 차별받는 땅의 분노는 사라지지 않았다.",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "REBELS"
+      ],
+      "place": "PYEONGAN_VILLAGE",
+      "props": [
+        "PROCLAMATION",
+        "LAMP"
+      ],
+      "prev": 21
+    },
+    "include": "hands unfolding blank proclamation under oil lamp, Joseon village room, no readable text",
+    "exclude": "modern clothing, helmet, peaked cap, epaulettes, gat on soldiers, western castle, japanese castle, kimono, readable text, logo, watermark, photo, 3d, gore",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, hands unfolding blank proclamation under oil lamp, Joseon village room, no readable text, MS shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 23,
+    "t": 82.5,
+    "beat": "ending",
+    "size": "CU",
+    "angle": "eye",
+    "intent": "왜 일어섰는지가 남았다는 말을 마을 사람 얼굴로 받는다",
+    "axis": {
+      "line": "봉기군 왼쪽에서 오른쪽으로, 관군 오른쪽에서 왼쪽으로 압박",
+      "direction": "left-to-right",
+      "eyeline": "마을 사람 왼쪽, 시선 오른쪽 격문 방향"
+    },
+    "camera": "hold",
+    "motion": [
+      {
+        "layer": "face",
+        "move": "눈빛",
+        "speed": 0.3
+      },
+      {
+        "layer": "breath",
+        "move": "입김",
+        "speed": 0.4
+      }
+    ],
+    "transition": "hard cut",
+    "on_screen": "격문을 바라보는 이름 없는 마을 사람 클로즈업 (슬로우 0.5배)",
+    "narration": "차가운 눈밭 위에 남은 것은 패배만이 아니었다. 성은 무너졌지만,",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "REBELS"
+      ],
+      "place": "PYEONGAN_VILLAGE",
+      "props": [
+        "PROCLAMATION"
+      ],
+      "prev": 22
+    },
+    "include": "Joseon commoner close-up looking right at proclamation, winter breath, slow motion, original face",
+    "exclude": "modern clothing, helmet, peaked cap, epaulettes, gat on soldiers, western castle, japanese castle, kimono, readable text, logo, watermark, photo, 3d, gore",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, Joseon commoner close-up looking right at proclamation, winter breath, slow motion, original face, CU shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 24,
+    "t": 85.5,
+    "beat": "ending",
+    "size": "WS",
+    "angle": "eye",
+    "intent": "기록에 남았다는 결말을 눈 덮인 마을과 먼 성으로 닫는다",
+    "axis": {
+      "line": "봉기군 왼쪽에서 오른쪽으로, 관군 오른쪽에서 왼쪽으로 압박",
+      "direction": "left-to-right",
+      "eyeline": "마을 왼쪽, 성 오른쪽 멀리, 빛 오른쪽"
+    },
+    "camera": "hold 1초 → 빠른 pull-out 0.9초 → hold",
+    "motion": [
+      {
+        "layer": "snow",
+        "move": "눈 그침",
+        "speed": 0.4
+      },
+      {
+        "layer": "light",
+        "move": "아침빛 번짐",
+        "speed": 0.6
+      }
+    ],
+    "transition": "match cut (격문 종이 → 눈 덮인 들판)",
+    "on_screen": "아침빛 속 눈 덮인 마을과 먼 정주성 전경",
+    "narration": "왜 일어섰는지는 기록에 남았다.",
+    "tts": null,
+    "refs": {
+      "chars": [],
+      "place": "PYEONGAN_VILLAGE",
+      "props": [],
+      "prev": 23
+    },
+    "include": "snowy Joseon village and distant fortress at dawn wide shot, calm light",
+    "exclude": "modern clothing, helmet, peaked cap, epaulettes, gat on soldiers, western castle, japanese castle, kimono, readable text, logo, watermark, photo, 3d, gore",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, snowy Joseon village and distant fortress at dawn wide shot, calm light, WS shot, eye angle, lower quarter simple empty"
+  }
+]
