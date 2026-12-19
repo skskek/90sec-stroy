@@ -1,0 +1,1046 @@
+[
+  {
+    "n": 1,
+    "t": 0.0,
+    "beat": "hook",
+    "size": "ECU",
+    "angle": "eye",
+    "intent": "도시락과 물통을 든 손으로 점심이 아니라는 긴장을 보여준다",
+    "axis": {
+      "line": "윤봉길 왼쪽에서 오른쪽 단상·고국으로, 반대 방향은 체포·순국에서만",
+      "direction": "left-to-right",
+      "eyeline": "윤봉길 왼쪽에서 오른쪽 단상으로, 시선 앞"
+    },
+    "camera": "hold 2초 → 빠른 push-in 0.7초 → hold",
+    "motion": [
+      {
+        "layer": "hand",
+        "move": "물통 움켜쥠",
+        "speed": 0.4
+      },
+      {
+        "layer": "crowd",
+        "move": "먼 움직임",
+        "speed": 0.5
+      }
+    ],
+    "transition": "hard cut",
+    "on_screen": "물통과 도시락을 든 손 익스트림 클로즈업",
+    "narration": "도시락과 물통을 든 청년이 기념식장으로 걸어 들어갔다.",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "YUN"
+      ],
+      "place": "HONGKOU",
+      "props": [
+        "WATER_BOTTLE",
+        "LUNCHBOX"
+      ],
+      "prev": null
+    },
+    "include": "hands holding plain water bottle and lunchbox, 1932 Shanghai park ceremony blurred behind",
+    "exclude": "modern clothing, smartphone, readable text, logo, watermark, photo, 3d, gore, bodies, torture, japanese castle, western castle",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, hands holding plain water bottle and lunchbox, 1932 Shanghai park ceremony blurred behind, ECU shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 2,
+    "t": 3.5,
+    "beat": "hook",
+    "size": "CU",
+    "angle": "eye",
+    "intent": "점심이 없다는 반전을 굳은 얼굴로 보여준다",
+    "axis": {
+      "line": "윤봉길 왼쪽에서 오른쪽 단상·고국으로, 반대 방향은 체포·순국에서만",
+      "direction": "left-to-right",
+      "eyeline": "윤봉길 왼쪽, 시선 오른쪽 단상"
+    },
+    "camera": "hold",
+    "motion": [
+      {
+        "layer": "face",
+        "move": "숨 고름",
+        "speed": 0.4
+      },
+      {
+        "layer": "wind",
+        "move": "옷자락",
+        "speed": 0.5
+      }
+    ],
+    "transition": "cut on action (걸음이 이어지는 중)",
+    "on_screen": "오른쪽 단상을 보는 윤봉길 클로즈업",
+    "narration": "그 안에는 점심이 없었다.",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "YUN"
+      ],
+      "place": "HONGKOU",
+      "props": [
+        "WATER_BOTTLE"
+      ],
+      "prev": 1
+    },
+    "include": "young Korean man Yun Bong-gil, short black hair, dark indigo suit, original face, close-up looking right",
+    "exclude": "modern clothing, smartphone, readable text, logo, watermark, photo, 3d, gore, bodies, torture, japanese castle, western castle",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, young Korean man Yun Bong-gil, short black hair, dark indigo suit, original face, close-up looking right, CU shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 3,
+    "t": 6.0,
+    "beat": "who-where",
+    "size": "WS",
+    "angle": "eye",
+    "intent": "1932년 훙커우공원 축하식의 규모를 보여준다",
+    "axis": {
+      "line": "윤봉길 왼쪽에서 오른쪽 단상·고국으로, 반대 방향은 체포·순국에서만",
+      "direction": "left-to-right",
+      "eyeline": "군중 왼쪽, 단상 오른쪽, 윤봉길 왼쪽에서 오른쪽으로"
+    },
+    "camera": "hold",
+    "motion": [
+      {
+        "layer": "crowd",
+        "move": "정렬",
+        "speed": 0.5
+      },
+      {
+        "layer": "flag",
+        "move": "깃발 흔들림",
+        "speed": 0.6
+      }
+    ],
+    "transition": "J컷 (행사 음악 0.7초 먼저)",
+    "on_screen": "훙커우공원 전경, 작은 명조 카드 '1932년 4월 29일 · 상하이 훙커우공원'",
+    "narration": "1932년 4월 29일, 상하이 훙커우공원에서 일본군의 전승 축하식이 열렸다.",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "YUN",
+        "CROWD"
+      ],
+      "place": "HONGKOU",
+      "props": [
+        "FLAG"
+      ],
+      "prev": 2
+    },
+    "include": "1932 Shanghai Hongkou Park ceremony wide shot, distant reviewing stand, crowd, no readable text",
+    "exclude": "modern clothing, smartphone, readable text, logo, watermark, photo, 3d, gore, bodies, torture, japanese castle, western castle",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, 1932 Shanghai Hongkou Park ceremony wide shot, distant reviewing stand, crowd, no readable text, WS shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 4,
+    "t": 10.5,
+    "beat": "who-where",
+    "size": "MS",
+    "angle": "eye",
+    "intent": "시점 인물 윤봉길을 행동으로 소개한다",
+    "axis": {
+      "line": "윤봉길 왼쪽에서 오른쪽 단상·고국으로, 반대 방향은 체포·순국에서만",
+      "direction": "left-to-right",
+      "eyeline": "윤봉길 왼쪽에서 오른쪽으로 걸음, 시선 단상"
+    },
+    "camera": "hold 1초 → 빠른 truck 0.7초 → hold",
+    "motion": [
+      {
+        "layer": "walk",
+        "move": "걸음",
+        "speed": 0.7
+      },
+      {
+        "layer": "hand",
+        "move": "물통 흔들림",
+        "speed": 0.4
+      }
+    ],
+    "transition": "hard cut",
+    "on_screen": "군중 사이를 걷는 윤봉길",
+    "narration": "앞장선 이는 예산에서 야학을 열고 『농민독본』을 쓴 윤봉길이었다.",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "YUN"
+      ],
+      "place": "HONGKOU",
+      "props": [
+        "WATER_BOTTLE",
+        "LUNCHBOX"
+      ],
+      "prev": 3
+    },
+    "include": "young Korean man Yun Bong-gil, short black hair, dark indigo suit, original face, walking right holding water bottle and lunchbox",
+    "exclude": "modern clothing, smartphone, readable text, logo, watermark, photo, 3d, gore, bodies, torture, japanese castle, western castle",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, young Korean man Yun Bong-gil, short black hair, dark indigo suit, original face, walking right holding water bottle and lunchbox, MS shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 5,
+    "t": 15.0,
+    "beat": "background",
+    "size": "MS",
+    "angle": "eye",
+    "intent": "야학 선생의 시작을 등불 아래 수업으로 보여준다",
+    "axis": {
+      "line": "윤봉길 왼쪽에서 오른쪽 단상·고국으로, 반대 방향은 체포·순국에서만",
+      "direction": "left-to-right",
+      "eyeline": "윤봉길 왼쪽, 학생들 오른쪽, 서로 마주 봄"
+    },
+    "camera": "hold",
+    "motion": [
+      {
+        "layer": "hand",
+        "move": "책장 넘김",
+        "speed": 0.5
+      },
+      {
+        "layer": "lamp",
+        "move": "등불 흔들림",
+        "speed": 0.5
+      }
+    ],
+    "transition": "hard cut",
+    "on_screen": "예산 야학에서 농민독본을 펼친 윤봉길, 글자는 읽을 수 없음, 카드 '예산 야학'",
+    "narration": "(앞 문장 이어짐)",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "YUN",
+        "STUDENTS"
+      ],
+      "place": "NIGHT_SCHOOL",
+      "props": [
+        "BOOK",
+        "LAMP"
+      ],
+      "prev": 4
+    },
+    "include": "young Korean teacher Yun Bong-gil in 1920s rural night school, oil lamp, blank textbook pages, students",
+    "exclude": "modern clothing, smartphone, readable text, logo, watermark, photo, 3d, gore, bodies, torture, japanese castle, western castle",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, young Korean teacher Yun Bong-gil in 1920s rural night school, oil lamp, blank textbook pages, students, MS shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 6,
+    "t": 19.5,
+    "beat": "background",
+    "size": "CU",
+    "angle": "eye",
+    "intent": "글을 깨우는 일을 학생 얼굴로 보여준다",
+    "axis": {
+      "line": "윤봉길 왼쪽에서 오른쪽 단상·고국으로, 반대 방향은 체포·순국에서만",
+      "direction": "left-to-right",
+      "eyeline": "학생 왼쪽, 시선 오른쪽 책"
+    },
+    "camera": "hold",
+    "motion": [
+      {
+        "layer": "face",
+        "move": "입술 움직임",
+        "speed": 0.4
+      },
+      {
+        "layer": "lamp",
+        "move": "빛 흔들림",
+        "speed": 0.5
+      }
+    ],
+    "transition": "hard cut",
+    "on_screen": "책을 따라 읽는 이름 없는 학생 클로즈업",
+    "narration": "그는 글을 모르는 농민을 깨우는 일부터 시작했다.",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "STUDENTS"
+      ],
+      "place": "NIGHT_SCHOOL",
+      "props": [
+        "BOOK",
+        "LAMP"
+      ],
+      "prev": 5
+    },
+    "include": "1920s Korean rural student close-up reading blank book under oil lamp, original face",
+    "exclude": "modern clothing, smartphone, readable text, logo, watermark, photo, 3d, gore, bodies, torture, japanese castle, western castle",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, 1920s Korean rural student close-up reading blank book under oil lamp, original face, CU shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 7,
+    "t": 23.5,
+    "beat": "background",
+    "size": "WS",
+    "angle": "eye",
+    "intent": "농촌만으로는 부족하다는 판단을 넓은 여백으로 보여준다",
+    "axis": {
+      "line": "윤봉길 왼쪽에서 오른쪽 단상·고국으로, 반대 방향은 체포·순국에서만",
+      "direction": "left-to-right",
+      "eyeline": "윤봉길 왼쪽 작게, 빈 들판 오른쪽 넓게"
+    },
+    "camera": "hold",
+    "motion": [
+      {
+        "layer": "wind",
+        "move": "풀 흔들림",
+        "speed": 0.6
+      },
+      {
+        "layer": "coat",
+        "move": "옷자락",
+        "speed": 0.5
+      }
+    ],
+    "transition": "hard cut",
+    "on_screen": "들판 끝에 홀로 선 윤봉길 전경, 넓은 여백",
+    "narration": "그러나 농촌을 살리는 것만으로는 나라를 되찾을 수 없다고 판단했다.",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "YUN"
+      ],
+      "place": "YESAN_FIELD",
+      "props": [],
+      "prev": 6
+    },
+    "include": "young Korean man Yun Bong-gil standing small at edge of 1920s Korean field, large negative space",
+    "exclude": "modern clothing, smartphone, readable text, logo, watermark, photo, 3d, gore, bodies, torture, japanese castle, western castle",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, young Korean man Yun Bong-gil standing small at edge of 1920s Korean field, large negative space, WS shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 8,
+    "t": 28.0,
+    "beat": "inciting",
+    "size": "MS",
+    "angle": "eye",
+    "intent": "김구와의 만남과 한인애국단 입단을 보여준다",
+    "axis": {
+      "line": "윤봉길 왼쪽에서 오른쪽 단상·고국으로, 반대 방향은 체포·순국에서만",
+      "direction": "left-to-right",
+      "eyeline": "윤봉길 왼쪽, 김구 오른쪽, 서로 마주 봄"
+    },
+    "camera": "hold 1초 → 빠른 push-in 0.6초 → hold",
+    "motion": [
+      {
+        "layer": "hands",
+        "move": "악수",
+        "speed": 0.5
+      },
+      {
+        "layer": "lamp",
+        "move": "빛",
+        "speed": 0.4
+      }
+    ],
+    "transition": "J컷 (찻잔 소리 0.5초 먼저)",
+    "on_screen": "상하이 작은 방에서 마주 앉은 윤봉길과 김구, 카드 '거사 사흘 전'",
+    "narration": "상하이에서 김구를 만나 한인애국단에 들어간 것은 거사 사흘 전이었다.",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "YUN",
+        "KIMGU"
+      ],
+      "place": "SHANGHAI_ROOM",
+      "props": [
+        "TEACUP"
+      ],
+      "prev": 7
+    },
+    "include": "two Korean men in 1932 Shanghai small room, Yun Bong-gil and Kim Gu original faces, tea cups, oil lamp",
+    "exclude": "modern clothing, smartphone, readable text, logo, watermark, photo, 3d, gore, bodies, torture, japanese castle, western castle",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, two Korean men in 1932 Shanghai small room, Yun Bong-gil and Kim Gu original faces, tea cups, oil lamp, MS shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 9,
+    "t": 32.5,
+    "beat": "inciting",
+    "size": "ECU",
+    "angle": "eye",
+    "intent": "시계를 바꾼 전승을 손과 시계로 존중해 보여준다",
+    "axis": {
+      "line": "윤봉길 왼쪽에서 오른쪽 단상·고국으로, 반대 방향은 체포·순국에서만",
+      "direction": "left-to-right",
+      "eyeline": "손 왼쪽, 시계 중앙, 시선 없음"
+    },
+    "camera": "hold",
+    "motion": [
+      {
+        "layer": "hands",
+        "move": "시계 건넴",
+        "speed": 0.4
+      },
+      {
+        "layer": "secondhand",
+        "move": "초침",
+        "speed": 0.5
+      }
+    ],
+    "transition": "match cut (둥근 시계 → 둥근 물통 입구)",
+    "on_screen": "낡은 손목시계를 건네는 손 익스트림 클로즈업",
+    "narration": "그날 아침, 그는 새 시계를 김구의 낡은 시계와 바꿨다고 전해진다.",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "YUN",
+        "KIMGU"
+      ],
+      "place": "SHANGHAI_ROOM",
+      "props": [
+        "WATCH"
+      ],
+      "prev": 8
+    },
+    "include": "hands exchanging plain 1932 wristwatch extreme close-up, no readable text",
+    "exclude": "modern clothing, smartphone, readable text, logo, watermark, photo, 3d, gore, bodies, torture, japanese castle, western castle",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, hands exchanging plain 1932 wristwatch extreme close-up, no readable text, ECU shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 10,
+    "t": 37.0,
+    "beat": "rising",
+    "size": "MS",
+    "angle": "eye",
+    "intent": "도시락과 물병 안내가 위장이 됐음을 소품으로 보여준다",
+    "axis": {
+      "line": "윤봉길 왼쪽에서 오른쪽 단상·고국으로, 반대 방향은 체포·순국에서만",
+      "direction": "left-to-right",
+      "eyeline": "윤봉길 왼쪽, 도시락·물통 중앙, 시선 아래"
+    },
+    "camera": "hold",
+    "motion": [
+      {
+        "layer": "hand",
+        "move": "물통 집음",
+        "speed": 0.6
+      },
+      {
+        "layer": "cloth",
+        "move": "보자기 움직임",
+        "speed": 0.5
+      }
+    ],
+    "transition": "hard cut",
+    "on_screen": "탁자 위 도시락과 물통을 집는 윤봉길",
+    "narration": "행사 안내가 도시락과 물병을 가져오라고 하자, 그 모습 그대로 폭탄을 준비했다.",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "YUN"
+      ],
+      "place": "SHANGHAI_ROOM",
+      "props": [
+        "WATER_BOTTLE",
+        "LUNCHBOX"
+      ],
+      "prev": 9
+    },
+    "include": "young Korean man Yun Bong-gil picking plain water bottle and lunchbox from table, 1932 room",
+    "exclude": "modern clothing, smartphone, readable text, logo, watermark, photo, 3d, gore, bodies, torture, japanese castle, western castle",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, young Korean man Yun Bong-gil picking plain water bottle and lunchbox from table, 1932 room, MS shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 11,
+    "t": 41.5,
+    "beat": "rising",
+    "size": "WS",
+    "angle": "eye",
+    "intent": "기념식장 입장과 단상과의 거리를 보여준다",
+    "axis": {
+      "line": "윤봉길 왼쪽에서 오른쪽 단상·고국으로, 반대 방향은 체포·순국에서만",
+      "direction": "left-to-right",
+      "eyeline": "윤봉길 왼쪽에서 오른쪽으로, 단상 오른쪽"
+    },
+    "camera": "hold 1초 → 빠른 truck 0.8초 → hold",
+    "motion": [
+      {
+        "layer": "walk",
+        "move": "걸음",
+        "speed": 0.8
+      },
+      {
+        "layer": "crowd",
+        "move": "군중 움직임",
+        "speed": 0.5
+      }
+    ],
+    "transition": "hard cut",
+    "on_screen": "군중 사이에서 단상 쪽으로 다가가는 윤봉길 전경",
+    "narration": "(앞 문장 이어짐)",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "YUN",
+        "CROWD"
+      ],
+      "place": "HONGKOU",
+      "props": [
+        "WATER_BOTTLE"
+      ],
+      "prev": 10
+    },
+    "include": "1932 Shanghai park ceremony, young Korean man walking right through crowd toward distant stand",
+    "exclude": "modern clothing, smartphone, readable text, logo, watermark, photo, 3d, gore, bodies, torture, japanese castle, western castle",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, 1932 Shanghai park ceremony, young Korean man walking right through crowd toward distant stand, WS shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 12,
+    "t": 45.5,
+    "beat": "rising",
+    "size": "CU",
+    "angle": "eye",
+    "intent": "던지기 직전의 결의를 얼굴로 보여준다",
+    "axis": {
+      "line": "윤봉길 왼쪽에서 오른쪽 단상·고국으로, 반대 방향은 체포·순국에서만",
+      "direction": "left-to-right",
+      "eyeline": "윤봉길 왼쪽, 시선 오른쪽 단상"
+    },
+    "camera": "hold 1.5초 → 빠른 push-in 0.6초 → hold",
+    "motion": [
+      {
+        "layer": "face",
+        "move": "턱 굳힘",
+        "speed": 0.4
+      },
+      {
+        "layer": "breath",
+        "move": "숨",
+        "speed": 0.4
+      }
+    ],
+    "transition": "hard cut",
+    "on_screen": "단상을 노려보는 윤봉길 클로즈업",
+    "narration": "단상을 향해 물통을 던진 순간,",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "YUN"
+      ],
+      "place": "HONGKOU",
+      "props": [
+        "WATER_BOTTLE"
+      ],
+      "prev": 11
+    },
+    "include": "young Korean man Yun Bong-gil close-up looking right, resolute, original face, 1932 park",
+    "exclude": "modern clothing, smartphone, readable text, logo, watermark, photo, 3d, gore, bodies, torture, japanese castle, western castle",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, young Korean man Yun Bong-gil close-up looking right, resolute, original face, 1932 park, CU shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 13,
+    "t": 48.5,
+    "beat": "rising",
+    "size": "MS",
+    "angle": "low",
+    "intent": "물통을 던지는 행동을 로우 앵글로 결의로 보여준다",
+    "axis": {
+      "line": "윤봉길 왼쪽에서 오른쪽 단상·고국으로, 반대 방향은 체포·순국에서만",
+      "direction": "left-to-right",
+      "eyeline": "윤봉길 왼쪽, 물통 왼쪽에서 오른쪽 단상으로"
+    },
+    "camera": "hold",
+    "motion": [
+      {
+        "layer": "arm",
+        "move": "던짐",
+        "speed": 0.9
+      },
+      {
+        "layer": "bottle",
+        "move": "날아감",
+        "speed": 0.9
+      }
+    ],
+    "transition": "cut on action (팔이 올라가는 중)",
+    "on_screen": "로우 앵글로 물통을 던지는 윤봉길, 유혈 묘사 없음",
+    "narration": "(앞 문장 이어짐)",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "YUN"
+      ],
+      "place": "HONGKOU",
+      "props": [
+        "WATER_BOTTLE"
+      ],
+      "prev": 12
+    },
+    "include": "low angle young Korean man Yun Bong-gil throwing water bottle right, 1932 park, no gore",
+    "exclude": "modern clothing, smartphone, readable text, logo, watermark, photo, 3d, gore, bodies, torture, japanese castle, western castle",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, low angle young Korean man Yun Bong-gil throwing water bottle right, 1932 park, no gore, MS shot, low angle, lower quarter simple empty"
+  },
+  {
+    "n": 14,
+    "t": 51.5,
+    "beat": "turn",
+    "size": "WS",
+    "angle": "eye",
+    "intent": "축하식이 멈춘 순간을 연기 없는 고요와 군중 반응으로 보여준다",
+    "axis": {
+      "line": "윤봉길 왼쪽에서 오른쪽 단상·고국으로, 반대 방향은 체포·순국에서만",
+      "direction": "left-to-right",
+      "eyeline": "단상 오른쪽, 군중 왼쪽, 방향 멈춤"
+    },
+    "camera": "hold 1초 → 빠른 pull-out 0.8초 → hold",
+    "motion": [
+      {
+        "layer": "crowd",
+        "move": "멈춤",
+        "speed": 0.4
+      },
+      {
+        "layer": "smoke",
+        "move": "먼 연기",
+        "speed": 0.5
+      }
+    ],
+    "transition": "hard cut",
+    "on_screen": "소음이 멈춘 기념식장 전경, 쓰러진 사람 묘사 없음",
+    "narration": "축하식의 소음은 멈췄다. 일본군 수뇌부가 쓰러졌고, 상하이의 임시정부는 거처를 옮겨야 했다.",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "CROWD"
+      ],
+      "place": "HONGKOU",
+      "props": [
+        "FLAG"
+      ],
+      "prev": 13
+    },
+    "include": "1932 Shanghai park ceremony suddenly still, distant smoke, crowd frozen, no bodies, no gore",
+    "exclude": "modern clothing, smartphone, readable text, logo, watermark, photo, 3d, gore, bodies, torture, japanese castle, western castle",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, 1932 Shanghai park ceremony suddenly still, distant smoke, crowd frozen, no bodies, no gore, WS shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 15,
+    "t": 55.0,
+    "beat": "turn",
+    "size": "MS",
+    "angle": "eye",
+    "intent": "체포를 끌려가는 뒷모습으로 존중해 보여준다",
+    "axis": {
+      "line": "윤봉길 왼쪽에서 오른쪽 단상·고국으로, 반대 방향은 체포·순국에서만",
+      "direction": "stopped",
+      "eyeline": "윤봉길 중앙에서 오른쪽으로, 헌병 양옆"
+    },
+    "camera": "hold",
+    "motion": [
+      {
+        "layer": "walk",
+        "move": "끌려감",
+        "speed": 0.6
+      },
+      {
+        "layer": "coat",
+        "move": "옷자락",
+        "speed": 0.5
+      }
+    ],
+    "transition": "L컷 (행사 소음 꼬리가 고요로 이어짐)",
+    "on_screen": "헌병 사이에 끌려가는 윤봉길 뒷모습, 구타 묘사 없음",
+    "narration": "그는 현장에서 체포됐고 사형을 선고받았다.",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "YUN",
+        "GUARDS"
+      ],
+      "place": "HONGKOU",
+      "props": [],
+      "prev": 14
+    },
+    "include": "young Korean man Yun Bong-gil led away from behind by 1932 military police, no violence, no gore",
+    "exclude": "modern clothing, smartphone, readable text, logo, watermark, photo, 3d, gore, bodies, torture, japanese castle, western castle",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, young Korean man Yun Bong-gil led away from behind by 1932 military police, no violence, no gore, MS shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 16,
+    "t": 59.5,
+    "beat": "result",
+    "size": "CU",
+    "angle": "high",
+    "intent": "판결 뒤의 무력감을 빈 의자 하이 앵글로 보여준다",
+    "axis": {
+      "line": "윤봉길 왼쪽에서 오른쪽 단상·고국으로, 반대 방향은 체포·순국에서만",
+      "direction": "left-to-right",
+      "eyeline": "빈 의자 중앙, 빛 왼쪽"
+    },
+    "camera": "hold",
+    "motion": [
+      {
+        "layer": "light",
+        "move": "빛 이동",
+        "speed": 0.4
+      },
+      {
+        "layer": "dust",
+        "move": "먼지",
+        "speed": 0.4
+      }
+    ],
+    "transition": "hard cut",
+    "on_screen": "하이 앵글로 본 빈 의자와 닫힌 문",
+    "narration": "(앞 문장 이어짐)",
+    "tts": null,
+    "refs": {
+      "chars": [],
+      "place": "PRISON_ROOM",
+      "props": [
+        "CHAIR"
+      ],
+      "prev": 15
+    },
+    "include": "empty wooden chair and closed door high angle, cold winter light, 1932",
+    "exclude": "modern clothing, smartphone, readable text, logo, watermark, photo, 3d, gore, bodies, torture, japanese castle, western castle",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, empty wooden chair and closed door high angle, cold winter light, 1932, CU shot, high angle, lower quarter simple empty"
+  },
+  {
+    "n": 17,
+    "t": 62.5,
+    "beat": "result",
+    "size": "WS",
+    "angle": "eye",
+    "intent": "가나자와 겨울과 순국 날짜를 넓은 여백으로 전한다",
+    "axis": {
+      "line": "윤봉길 왼쪽에서 오른쪽 단상·고국으로, 반대 방향은 체포·순국에서만",
+      "direction": "stopped",
+      "eyeline": "건물 오른쪽 작게, 눈밭 왼쪽 넓게"
+    },
+    "camera": "hold 1초 → 빠른 pull-out 0.8초 → hold",
+    "motion": [
+      {
+        "layer": "snow",
+        "move": "눈 내림",
+        "speed": 0.6
+      },
+      {
+        "layer": "smoke",
+        "move": "굴뚝 연기",
+        "speed": 0.4
+      }
+    ],
+    "transition": "J컷 (바람 소리 0.7초 먼저)",
+    "on_screen": "눈 덮인 가나자와 건물 전경, 카드 '1932년 12월 19일 · 가나자와', 형장 묘사 없음",
+    "narration": "그해 12월 19일, 일본 가나자와에서 순국했다.",
+    "tts": null,
+    "refs": {
+      "chars": [],
+      "place": "KANAZAWA",
+      "props": [],
+      "prev": 16
+    },
+    "include": "snowy 1932 Kanazawa building exterior wide shot, large negative space, no execution scene",
+    "exclude": "modern clothing, smartphone, readable text, logo, watermark, photo, 3d, gore, bodies, torture, japanese castle, western castle",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, snowy 1932 Kanazawa building exterior wide shot, large negative space, no execution scene, WS shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 18,
+    "t": 67.0,
+    "beat": "result",
+    "size": "ECU",
+    "angle": "eye",
+    "intent": "표식 없는 땅을 눈 위 빈 자리로 존중해 보여준다",
+    "axis": {
+      "line": "윤봉길 왼쪽에서 오른쪽 단상·고국으로, 반대 방향은 체포·순국에서만",
+      "direction": "left-to-right",
+      "eyeline": "빈 눈밭 중앙, 발자국 왼쪽에서 오른쪽으로 사라짐"
+    },
+    "camera": "hold",
+    "motion": [
+      {
+        "layer": "snow",
+        "move": "눈 쌓임",
+        "speed": 0.4
+      },
+      {
+        "layer": "wind",
+        "move": "눈 날림",
+        "speed": 0.5
+      }
+    ],
+    "transition": "match cut (둥근 시계 → 눈 위 둥근 자국)",
+    "on_screen": "표식 없는 눈밭 익스트림 클로즈업, 시신 묘사 없음",
+    "narration": "유해는 한동안 표식 없는 땅에 묻혀 있었다고 전해진다.",
+    "tts": null,
+    "refs": {
+      "chars": [],
+      "place": "KANAZAWA",
+      "props": [],
+      "prev": 17
+    },
+    "include": "unmarked snowy ground extreme close-up, fading footprints, quiet winter light, no bodies",
+    "exclude": "modern clothing, smartphone, readable text, logo, watermark, photo, 3d, gore, bodies, torture, japanese castle, western castle",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, unmarked snowy ground extreme close-up, fading footprints, quiet winter light, no bodies, ECU shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 19,
+    "t": 71.5,
+    "beat": "result",
+    "size": "MS",
+    "angle": "eye",
+    "intent": "고국으로 돌아온 길을 기차 창과 태극기로 보여준다",
+    "axis": {
+      "line": "윤봉길 왼쪽에서 오른쪽 단상·고국으로, 반대 방향은 체포·순국에서만",
+      "direction": "left-to-right",
+      "eyeline": "기차 왼쪽에서 오른쪽으로, 태극기 중앙"
+    },
+    "camera": "hold 1초 → 빠른 truck 0.7초 → hold",
+    "motion": [
+      {
+        "layer": "train",
+        "move": "이동",
+        "speed": 0.7
+      },
+      {
+        "layer": "flag",
+        "move": "태극기 흔들림",
+        "speed": 0.6
+      }
+    ],
+    "transition": "hard cut",
+    "on_screen": "태극기를 든 사람들 곁을 지나는 기차, 카드 '광복 뒤 봉환'",
+    "narration": "(앞 문장 이어짐)",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "CROWD"
+      ],
+      "place": "STATION",
+      "props": [
+        "TAEGEUKGI",
+        "TRAIN"
+      ],
+      "prev": 18
+    },
+    "include": "1946 Korean station, people holding Taegeukgi flag, train passing right, hopeful light",
+    "exclude": "modern clothing, smartphone, readable text, logo, watermark, photo, 3d, gore, bodies, torture, japanese castle, western castle",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, 1946 Korean station, people holding Taegeukgi flag, train passing right, hopeful light, MS shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 20,
+    "t": 75.5,
+    "beat": "ending",
+    "size": "WS",
+    "angle": "eye",
+    "intent": "효창공원 안장을 고요한 묘역 전경으로 보여준다",
+    "axis": {
+      "line": "윤봉길 왼쪽에서 오른쪽 단상·고국으로, 반대 방향은 체포·순국에서만",
+      "direction": "left-to-right",
+      "eyeline": "묘역 오른쪽, 나무 왼쪽, 빛 오른쪽"
+    },
+    "camera": "hold",
+    "motion": [
+      {
+        "layer": "leaves",
+        "move": "잎 흔들림",
+        "speed": 0.5
+      },
+      {
+        "layer": "light",
+        "move": "빛 번짐",
+        "speed": 0.5
+      }
+    ],
+    "transition": "hard cut",
+    "on_screen": "효창공원 삼의사 묘역 전경, 비석 글자는 읽을 수 없음",
+    "narration": "광복 뒤에야 고국으로 돌아와 효창공원에 안장됐다.",
+    "tts": null,
+    "refs": {
+      "chars": [],
+      "place": "HYOCHANG",
+      "props": [],
+      "prev": 19
+    },
+    "include": "quiet Hyochang Park memorial graves wide shot, trees, morning light, unreadable stone",
+    "exclude": "modern clothing, smartphone, readable text, logo, watermark, photo, 3d, gore, bodies, torture, japanese castle, western castle",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, quiet Hyochang Park memorial graves wide shot, trees, morning light, unreadable stone, WS shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 21,
+    "t": 79.0,
+    "beat": "ending",
+    "size": "CU",
+    "angle": "eye",
+    "intent": "야학의 등불을 다시 보여주며 시작과 끝을 잇는다",
+    "axis": {
+      "line": "윤봉길 왼쪽에서 오른쪽 단상·고국으로, 반대 방향은 체포·순국에서만",
+      "direction": "left-to-right",
+      "eyeline": "등불 중앙, 책 왼쪽, 시선 없음"
+    },
+    "camera": "hold",
+    "motion": [
+      {
+        "layer": "flame",
+        "move": "등불 흔들림",
+        "speed": 0.5
+      },
+      {
+        "layer": "page",
+        "move": "책장",
+        "speed": 0.4
+      }
+    ],
+    "transition": "hard cut",
+    "on_screen": "농민독본 곁 등불 클로즈업 (슬로우 0.5배)",
+    "narration": "야학의 등불에서 시작된 길은,",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "YUN"
+      ],
+      "place": "NIGHT_SCHOOL",
+      "props": [
+        "BOOK",
+        "LAMP"
+      ],
+      "prev": 20
+    },
+    "include": "oil lamp beside blank textbook close-up, warm light, slow motion",
+    "exclude": "modern clothing, smartphone, readable text, logo, watermark, photo, 3d, gore, bodies, torture, japanese castle, western castle",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, oil lamp beside blank textbook close-up, warm light, slow motion, CU shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 22,
+    "t": 82.0,
+    "beat": "ending",
+    "size": "MS",
+    "angle": "eye",
+    "intent": "집으로 돌아왔다는 말을 묘역 앞 이름 없는 방문자로 받는다",
+    "axis": {
+      "line": "윤봉길 왼쪽에서 오른쪽 단상·고국으로, 반대 방향은 체포·순국에서만",
+      "direction": "left-to-right",
+      "eyeline": "방문자 왼쪽, 묘역 오른쪽, 시선 오른쪽"
+    },
+    "camera": "hold",
+    "motion": [
+      {
+        "layer": "bow",
+        "move": "고개 숙임",
+        "speed": 0.4
+      },
+      {
+        "layer": "leaves",
+        "move": "잎",
+        "speed": 0.5
+      }
+    ],
+    "transition": "hard cut",
+    "on_screen": "묘역 앞에서 고개 숙이는 이름 없는 방문자",
+    "narration": "끝내 집으로 돌아왔다.",
+    "tts": null,
+    "refs": {
+      "chars": [
+        "VISITOR"
+      ],
+      "place": "HYOCHANG",
+      "props": [],
+      "prev": 21
+    },
+    "include": "unnamed visitor bowing before memorial grave in Hyochang Park, trees, morning light",
+    "exclude": "modern clothing, smartphone, readable text, logo, watermark, photo, 3d, gore, bodies, torture, japanese castle, western castle",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, unnamed visitor bowing before memorial grave in Hyochang Park, trees, morning light, MS shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 23,
+    "t": 85.0,
+    "beat": "ending",
+    "size": "WS",
+    "angle": "eye",
+    "intent": "기록이 남았다는 여운을 넓은 공원 전경으로 닫는다",
+    "axis": {
+      "line": "윤봉길 왼쪽에서 오른쪽 단상·고국으로, 반대 방향은 체포·순국에서만",
+      "direction": "left-to-right",
+      "eyeline": "공원 왼쪽 넓게, 묘역 오른쪽 작게"
+    },
+    "camera": "hold 1초 → 빠른 pull-out 0.9초 → hold",
+    "motion": [
+      {
+        "layer": "light",
+        "move": "아침빛",
+        "speed": 0.6
+      },
+      {
+        "layer": "leaves",
+        "move": "잎 흔들림",
+        "speed": 0.5
+      }
+    ],
+    "transition": "hard cut",
+    "on_screen": "아침빛 속 효창공원 전경, 넓은 여백",
+    "narration": "(마지막 문장 여운)",
+    "tts": null,
+    "refs": {
+      "chars": [],
+      "place": "HYOCHANG",
+      "props": [],
+      "prev": 22
+    },
+    "include": "Hyochang Park at dawn wide shot, memorial small at right, calm light, large negative space",
+    "exclude": "modern clothing, smartphone, readable text, logo, watermark, photo, 3d, gore, bodies, torture, japanese castle, western castle",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, Hyochang Park at dawn wide shot, memorial small at right, calm light, large negative space, WS shot, eye angle, lower quarter simple empty"
+  },
+  {
+    "n": 24,
+    "t": 87.5,
+    "beat": "ending",
+    "size": "CU",
+    "angle": "eye",
+    "intent": "마지막 여운을 등불과 책의 잔상으로 닫는다",
+    "axis": {
+      "line": "윤봉길 왼쪽에서 오른쪽 단상·고국으로, 반대 방향은 체포·순국에서만",
+      "direction": "left-to-right",
+      "eyeline": "등불 중앙, 어둠 주변"
+    },
+    "camera": "hold",
+    "motion": [
+      {
+        "layer": "flame",
+        "move": "등불 잦아듦",
+        "speed": 0.4
+      },
+      {
+        "layer": "dust",
+        "move": "먼지",
+        "speed": 0.3
+      }
+    ],
+    "transition": "hard cut",
+    "on_screen": "어둠 속 등불 클로즈업, 마지막 자막 유지",
+    "narration": "(마지막 문장 여운)",
+    "tts": null,
+    "refs": {
+      "chars": "(마지막 문장 여운)",
+      "place": "NIGHT_SCHOOL",
+      "props": [
+        "LAMP",
+        "BOOK"
+      ],
+      "prev": 23
+    },
+    "include": "single oil lamp in darkness close-up, warm glow, quiet ending",
+    "exclude": "modern clothing, smartphone, readable text, logo, watermark, photo, 3d, gore, bodies, torture, japanese castle, western castle",
+    "alt_of": null,
+    "prompt": "flat 2d korean webtoon, bold black ink outlines, flat cel colors, muted ochre indigo grey red palette, single oil lamp in darkness close-up, warm glow, quiet ending, CU shot, eye angle, lower quarter simple empty"
+  }
+]
